@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T08:00:06-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "carel-boss-refrigeration-controllers",
+   "domain": "cyber",
+   "title": "Attackers have broken into CAREL controllers that run commercial refrigeration and air conditioning",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-149358, CVSS 9.3; exploitation seen November 2026; no victims or counts published (22 Dec)",
+   "summary": "The Italian manufacturer CAREL said on 21 December that a built-in account with predictable credentials in its boss supervisors was exploited in some cases in November. An intruder can change temperature settings, schedules and alarms. Italy's cyber agency also reports active exploitation. Fixes have been available since April and May. No victim, country or spoiled stock has been reported.",
+   "why": "Equipment of this kind supervises commercial refrigeration, so tampering could spoil chilled stock; no US case is known.",
+   "sources": [
+    {
+     "name": "CAREL security advisory 26073",
+     "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+    },
+    {
+     "name": "Italian National Cybersecurity Agency (CSIRT Italia)",
+     "url": "https://www.acn.gov.it/portale/w/rilevata-vulnerabilita-in-prodotti-carel"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 2,
+   "id": "king-county-measles-children-dec22",
+   "domain": "disease",
+   "title": "Measles case with no known source at a Tukwila, Washington elementary school",
+   "importance": 3,
+   "place": "Tukwila, Washington, United States",
+   "lat": 47.48,
+   "lon": -122.27,
+   "status": "confirmed",
+   "numbers": "4 King County child cases in a week; 7 county residents in 2026; 61 in Washington before this case (24 Dec)",
+   "summary": "An unvaccinated King County child under 13 has measles and attended Thorndyke Elementary in Tukwila on 16, 17 and 18 December while contagious. The child had no recent travel, no known contact with a case and no obvious link to the county's three other child cases this week. Public Health – Seattle & King County said on 24 December that measles may be spreading unrecognized in the community. The child is recovering at home. Symptoms in anyone infected at the school could appear up to 8 January.",
+   "why": "Earlier cases this week were traced to travel; this one was not, so exposure in the Seattle area may go beyond the places listed.",
+   "action": "Check that everyone in the household has had two MMR doses, and call ahead before visiting a clinic with fever and rash.",
+   "update": {
+    "was": "2 linked cases, traced to an infection caught overseas",
+    "now": "A further case at an elementary school with no travel, no known contact and no link to the others",
+    "why": "First sign this month of measles spreading undetected in the community, with exposure at a school"
+   },
+   "sources": [
+    {
+     "name": "Public Health – Seattle & King County, 24 Dec",
+     "url": "https://publichealthinsider.com/2026/12/24/fourth-measles-case-identified-in-king-county-child-this-week/"
+    },
+    {
+     "name": "King County measles page: exposure list and case counts",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/measles"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 3,
+   "id": "partyline-bill-pay-skimmer",
+   "domain": "cyber",
+   "title": "Code used to steal card numbers found on 300+ bill, tax and fine payment pages, many in the US",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "reported",
+   "numbers": "300+ payment pages in 8 countries; 14 Alabama county tax portals still affected (23 Dec)",
+   "summary": "Security firm Guardio reported on 24 December that one group planted card-skimming loaders on payment pages for property tax, utility bills, parking fines and tolls. US examples include 14 Alabama county tax portals, the TELeasy utility-bill system, the Everyware pay-by-text service and RenCommerce, which runs 220+ furniture and appliance stores. Some still carried the code on 23 December. Card theft is confirmed only for an earlier wave on about 80 US newspaper checkouts; elsewhere only the loader was seen. No Northwest site is named.",
+   "why": "Households pay local bills and fines through shared vendors like these, and a tampered page looks normal.",
+   "action": "If you typed a card number into one of the named services since mid-November, ask your bank for a new card. Guardio says Apple Pay, Google Pay and PayPal do not pass through these forms.",
+   "sources": [
+    {
+     "name": "Guardio Labs",
+     "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 4,
+   "id": "vagaro-breach",
+   "domain": "cyber",
+   "title": "Salon and gym booking service Vagaro: 16.9 million accounts exposed, with passwords treated as readable",
+   "importance": 3,
+   "place": "Washington State, United States",
+   "lat": 47.04,
+   "lon": -122.9,
+   "status": "confirmed",
+   "numbers": "71,910 in Washington (WA AG, 21 Dec); 16,880,667 in all (Delaware filing, via claims sites)",
+   "summary": "Vagaro, which runs online booking for salons, spas and fitness studios, told Washington's attorney general on 21 December that an intruder got into account data on 23 October. It includes names, birth dates, emails and encrypted passwords, plus the key that can decrypt them. Vagaro has seen no misuse and says no card, bank or Social Security numbers were involved. Notices go out by email or text from 21 to 30 December.",
+   "why": "Many people have an account from booking a haircut or class, and a reused password opens other accounts.",
+   "action": "If you have booked through Vagaro, change that password there and anywhere else you used it. Type vagaro.com yourself; do not follow links in messages.",
+   "sources": [
+    {
+     "name": "Vagaro letter to the Washington Attorney General",
+     "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44621.pdf"
+    },
+    {
+     "name": "Washington Attorney General breach list",
+     "url": "https://www.atg.wa.gov/data-breach-notifications"
+    },
+    {
+     "name": "ClaimMoney",
+     "url": "https://claimmoney.com/data-breach/vagaro-2026/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 5,
+   "id": "moneris-canada-payments-breach",
+   "domain": "cyber",
+   "title": "Canada: intruder at the largest card processor, Moneris, took some card data; some services still down",
+   "importance": 2,
+   "place": "Toronto, Ontario, Canada",
+   "lat": 43.65,
+   "lon": -79.38,
+   "status": "confirmed",
+   "numbers": "Three services still down, two restored (24 Dec); no count of cards or merchants given",
+   "summary": "Moneris, which handles about a third of transactions in Canada, says an intruder obtained merchant information and a very limited amount of consumer card and contact data. Two merchant portals came back by 24 December; its Go Portal, Tap-to-Pay app and programming interface were still down. Store terminals have kept working.",
+   "why": "Shops in British Columbia may be unable to take some online or phone payments or process refunds.",
+   "sources": [
+    {
+     "name": "Moneris status page",
+     "url": "https://status.moneris.com/incidents/dngnj20t46sj"
+    },
+    {
+     "name": "CHCH News",
+     "url": "https://www.chch.com/chch-news/prolonged-disruptions-at-moneris-expose-local-need-to-improve-cybersecurity/"
+    },
+    {
+     "name": "The Logic",
+     "url": "https://thelogic.co/briefing/moneris-cyberattack-leaves-merchants-scrambling-ahead-of-christmas/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-24T17:30:00-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

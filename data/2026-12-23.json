@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:00:01-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "puget-sound-snow-power-outage",
+   "domain": "cyber",
+   "title": "Correction: Amtrak's Seattle-Portland trains are running again; about 51,000 in Washington lack power",
+   "importance": 2,
+   "place": "Seattle, Washington, United States",
+   "lat": 47.61,
+   "lon": -122.33,
+   "status": "confirmed",
+   "numbers": "51,440 customers out statewide, 45,134 of them PSE (23 Dec, 07:00 PST); peak over 470,000 on 20 Dec",
+   "summary": "This morning's report said the trains were halted. Amtrak told KIRO 7 that service was restored on Tuesday afternoon, 22 December, so that entry was out of date. Homes and businesses still without power on Wednesday morning were about 11% of Sunday's peak. Puget Sound Energy calls the repair a multi-day effort.",
+   "why": "It affects holiday travel between Seattle and Portland, and homes around Puget Sound still without power.",
+   "update": {
+    "was": "Seattle-Portland trains halted until further notice; over 70,000 PSE customers out",
+    "now": "trains restored 22 Dec; 45,134 PSE customers out",
+    "why": "corrects this morning's report, which said the trains were still halted"
+   },
+   "sources": [
+    {
+     "name": "KIRO 7 (Amtrak)",
+     "url": "https://www.kiro7.com/news/local/amtrak-halts-seattle-portland-trains-storm-disruptions-continue-across-region/SVW5QVKIIZAOJH4M62CUZ6A56U/"
+    },
+    {
+     "name": "KIRO 7 (power)",
+     "url": "https://www.kiro7.com/news/local/wa-power-outages-linger-into-day-4-more-than-50000-remain-dark/QQYRYTJ2AVDXVADSRTIWKVM5ZY/"
+    }
+   ],
+   "card": false,
+   "edition": "pm",
+   "changed": true
+  },
+  {
+   "n": 2,
+   "id": "ohiohealth-breach",
+   "domain": "cyber",
+   "title": "OhioHealth breach exposed data on about 3 million patients and clinicians, some with SSNs",
+   "importance": 3,
+   "place": "Columbus, Ohio, United States",
+   "lat": 39.96,
+   "lon": -83.0,
+   "status": "confirmed",
+   "numbers": "About 3 million people (OhioHealth, 18 Dec); data copied 20 to 24 July 2026",
+   "summary": "The hospital system OhioHealth says an intruder copied files from its systems and those of a business associate between 20 and 24 July. Letters are going to about three million patients, physicians and other clinicians. Depending on the person, the files held names, birth dates, Social Security numbers, medical record numbers and some clinical information. OhioHealth announced it on 18 December and says it has no indication of misuse.",
+   "why": "It affects anyone who has been an OhioHealth patient, including people who have since moved to another state.",
+   "action": "Former OhioHealth patients can check ohiohealth.com/notice or call 1-855-720-0090 for the free credit monitoring.",
+   "sources": [
+    {
+     "name": "OhioHealth",
+     "url": "https://newsroom.ohiohealth.com/ohiohealth-takes-steps-to-protect-individuals-following-data-security-incident/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 3,
+   "id": "mcminnville-oregon-breach",
+   "domain": "cyber",
+   "title": "McMinnville, Oregon breach: 122,864 people; free credit monitoring sign-up closes about 28 December",
+   "importance": 3,
+   "place": "McMinnville, Oregon, United States",
+   "lat": 45.21,
+   "lon": -123.2,
+   "status": "confirmed",
+   "numbers": "122,864 people (Oregon DOJ filing, 29 Sep); access from 1 Jun to 18 Jul 2026",
+   "summary": "This is not a new breach, but a deadline is close. The City of McMinnville says files holding names, driver's license numbers and Social Security numbers may have been copied between 1 June and 18 July. The state filing lists 122,864 people. Notices are dated 29 September, and KPTV reports that recipients have 90 days from the date on their letter to sign up for a year of free credit monitoring.",
+   "why": "It involves Social Security numbers held by a Northwest city, and the free protection is about to lapse for people who have not enrolled.",
+   "action": "If you had a letter from the city, enroll with its code within 90 days of its date; helpline 1-833-544-7562.",
+   "sources": [
+    {
+     "name": "City of McMinnville",
+     "url": "https://www.mcminnvilleoregon.gov/citymanager/page/city-mcminnville-notice-data-privacy-event"
+    },
+    {
+     "name": "Oregon DOJ breach list",
+     "url": "https://justice.oregon.gov/consumer/DataBreach/"
+    },
+    {
+     "name": "KPTV",
+     "url": "https://www.kptv.com/2026/12/12/mcminnville-data-breach-exposes-growing-reach-cybercrime-oregon/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 4,
+   "id": "darksword-iphone-news-sites",
+   "domain": "cyber",
+   "title": "iPhone data-stealing code also found on company websites, including two in the US",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "reported",
+   "numbers": "30 Lavazza country sites and at least 10 other company sites, 27 Nov to 19 Dec; fails on iOS 26 and later",
+   "summary": "This morning's entry covered nine hacked news sites, none in the US. A separate report, published 21 December, says a similar iPhone attack kit was on 30 country sites of the coffee maker Lavazza and at least 10 other company sites in Europe, the US and India. The US sites named are bluerobotics.com and racetopprint.com; Lavazza's US site was not affected. The kit targets iPhones and iPads on versions older than iOS 26 and stops on iOS 26 and later. The finding comes from Ask Haris, a scam-checking service in the UAE. No count of infected phones is given.",
+   "why": "An iPhone still on iOS 18 or older could be attacked just by opening an ordinary shopping or company page.",
+   "action": "Check Settings, General, Software Update on each iPhone and iPad, and install the newest version offered.",
+   "update": {
+    "was": "9 news sites in 6 countries, none in the US",
+    "now": "also 30 Lavazza sites and at least 10 other company sites, some in the US",
+    "why": "about 40 more sites, and US company sites are now among them"
+   },
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
+    }
+   ],
+   "card": true,
+   "edition": "pm",
+   "changed": true
+  },
+  {
+   "n": 5,
+   "id": "bank-of-canada-cash-warning",
+   "domain": "cyber",
+   "title": "Canada: some bank branches, one in Kelowna, B.C., ran short of cash after the cyberattack warning",
+   "importance": 2,
+   "place": "Kelowna, British Columbia, Canada",
+   "lat": 49.89,
+   "lon": -119.5,
+   "status": "reported",
+   "numbers": "Shortages reported at branches in Ottawa and Kelowna (22 Dec); no attack on banks reported",
+   "summary": "Global News found branches in Ottawa and Kelowna that ran out of cash or small bills after Ottawa told households to keep several days of spending money at home. The cause is precautionary withdrawals, not an attack. The Canadian Bankers Association says banks have well-established processes for supplying cash.",
+   "why": "It shows how quickly local branches can run short when many households withdraw cash at once.",
+   "update": {
+    "was": "A warning only, with no effect on banks",
+    "now": "Some branches in Ottawa and Kelowna ran short of cash or small bills",
+    "why": "The warning has changed public behaviour enough to cause local shortages, including in British Columbia"
+   },
+   "sources": [
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-advice-cyberattack-warning/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 6,
+   "id": "quickfetch-card-skimmer",
+   "domain": "cyber",
+   "title": "Card-stealing code found on DigiCert's checkout; scripts at Barnes & Noble and Gap were also tampered with",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "reported",
+   "numbers": "Skimmer confirmed at DigiCert (22 Dec) and Fandango (8 to 11 Oct); Barnes & Noble script altered 21 Dec",
+   "summary": "Security firm Sansec says one campaign, QuickFetch, alters code that shopping sites load, often from outside suppliers. It found code copying card numbers and security codes on DigiCert's cart on 22 December. Fandango told customers that card details entered from 8 to 11 October may have been exposed. A script used by Barnes & Noble, Paper Source and SparkNotes was altered on 21 December and cleaned the same day; Gap's was altered on 7 and 10 December. Sansec also names Lowe's and Spectrum. It does not report card theft at those six, and no count of affected shoppers has been published.",
+   "why": "Several are stores that US households use, and the tampering fell in the holiday shopping weeks.",
+   "action": "If you paid by card on the DigiCert site this month, or on Fandango from 8 to 11 October, check the card statement for charges you do not recognize.",
+   "sources": [
+    {
+     "name": "Sansec",
+     "url": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    },
+    {
+     "name": "GBHackers",
+     "url": "https://gbhackers.com/quickfetch-supply-chain-attacks/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "cu-answers-credit-union-outage",
+   "domain": "cyber",
+   "title": "Security incident at a credit union technology firm cut online banking at four Midwest credit unions",
+   "importance": 2,
+   "place": "Grand Rapids, Michigan, United States",
+   "lat": 42.96,
+   "lon": -85.67,
+   "status": "reported",
+   "numbers": "4 credit unions in IA, MI, OH and IN reported outages from 18 Dec; the firm serves 222 in 33 states",
+   "summary": "CU*Answers restricted access after what one client, MEMBERS1st in Iowa, called a targeted cybersecurity incident. Service is partly back, and the credit unions that commented on cards said they kept working. In a separate incident, the firm says an intruder could see some member statements. No Northwest credit union has been found reporting an outage.",
+   "why": "The firm runs online banking for small credit unions across much of the country.",
+   "sources": [
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/"
+    },
+    {
+     "name": "MEMBERS1st",
+     "url": "https://members1st.com/12-18-2026-service-interruption/"
+    },
+    {
+     "name": "CU*Answers",
+     "url": "https://www.cuanswers.com/2026/12/edoc-security-incident-questions-and-answers-for-credit-unions/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-23T18:30:07-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

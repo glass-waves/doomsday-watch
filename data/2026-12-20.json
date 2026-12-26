@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:00:05-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "csg-forte-payments-outage",
+   "domain": "cyber",
+   "title": "CSG billing attack now hits TV and internet accounts: DISH cannot process account changes",
+   "importance": 3,
+   "place": "Allen, Texas, United States",
+   "lat": 33.1,
+   "lon": -96.67,
+   "status": "confirmed",
+   "numbers": "Down since 16 Dec 22:25 PST, no restoration estimate (19 Dec 18:30 EST); DISH account changes and transactions affected",
+   "summary": "CSG, the parent of payment processor Forte, says it took its systems offline after what it calls a sophisticated AI-assisted cyberattack and is working with the FBI. It gives no restoration estimate and cannot yet say whether data was taken. DISH says a third-party vendor outage is affecting account changes and transactions, and takes payments by phone. CSG also bills for Comcast and Spectrum; trade press reports problems there, but neither company has confirmed it.",
+   "why": "CSG handles billing for large US cable, TV and internet providers as well as county, utility and rent payments, so bills paid online may fail or post late.",
+   "action": "If a TV, internet, utility or rent payment will not go through online, pay by phone or another method before the due date and keep a record.",
+   "update": {
+    "was": "Forte payment processing down (card, ACH, online bill pay) after a security incident",
+    "now": "Parent CSG offline company-wide after a cyberattack, FBI involved; DISH confirms TV account transactions affected; 3 days with no restoration estimate",
+    "why": "Spread from payment processing into TV and internet provider billing, and lasting days with no restoration estimate"
+   },
+   "sources": [
+    {
+     "name": "CSG service update",
+     "url": "https://www.csgi.com/csg-service-update"
+    },
+    {
+     "name": "DISH billing support notice",
+     "url": "https://support.dish.com/getting-started/billing-and-payments"
+    },
+    {
+     "name": "CSG Forte status",
+     "url": "https://status.forte.net/history.rss"
+    },
+    {
+     "name": "TMC Insight",
+     "url": "https://insight.tmcnet.com/insight/csg-cyberattack-disrupts-billing-systems-for-comcast-and-dish-8f4a05"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "advancedmd-outage",
+   "domain": "cyber",
+   "title": "Medical-office software AdvancedMD offline since 17 Dec over a security concern; e-prescribing down",
+   "importance": 3,
+   "place": "South Jordan, Utah, United States",
+   "lat": 40.56,
+   "lon": -111.93,
+   "status": "confirmed",
+   "numbers": "Offline since 17 Dec 07:08 MST; about 13,000 practices use it; expected down through at least end of 20 Dec (19 Dec 19:59 MST)",
+   "summary": "AdvancedMD, cloud records and billing software used by about 13,000 US medical practices, took its whole platform offline on 17 Dec while it investigates an undisclosed security concern. Its status page lists records, e-prescribing, telehealth, patient portal, scheduling and claims as down, and expects the outage to last through at least Sunday 20 Dec. It has not said whether patient data was accessed. Integration partner Redox has cut its connections.",
+   "why": "Patients of small and mid-size practices nationwide may find portals, online booking and electronic prescriptions unavailable, delaying refills and appointments.",
+   "action": "If a prescription refill from a doctor's office is due, call the office or pharmacy to confirm it was sent.",
+   "sources": [
+    {
+     "name": "AdvancedMD status page",
+     "url": "https://status.advancedmd.com/"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/advancedmd-health-care-software-outage/"
+    }
+   ],
+   "card": true
+  }
+ ]
+}

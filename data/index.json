@@ -1,0 +1,76 @@
+{
+ "updated": "2026-12-26T07:00:02-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-26",
+   "disease": 0,
+   "cyber": 2,
+   "top": "Blackboard, course software used by many colleges, taken offline worldwide over a security incident"
+  },
+  {
+   "date": "2026-12-25",
+   "disease": 1,
+   "cyber": 5,
+   "top": "PointClickCare, records software for many US nursing homes, shut down after suspicious activity",
+   "pm": 3
+  },
+  {
+   "date": "2026-12-24",
+   "disease": 1,
+   "cyber": 4,
+   "top": "Measles case with no known source at a Tukwila, Washington elementary school",
+   "pm": 4
+  },
+  {
+   "date": "2026-12-23",
+   "disease": 0,
+   "cyber": 7,
+   "top": "OhioHealth breach exposed data on about 3 million patients and clinicians, some with SSNs",
+   "pm": 4
+  },
+  {
+   "date": "2026-12-22",
+   "disease": 2,
+   "cyber": 3,
+   "top": "AdvancedMD confirms an intruder; medical-office software to stay down a sixth day, no return date",
+   "pm": 2
+  },
+  {
+   "date": "2026-12-21",
+   "disease": 0,
+   "cyber": 9,
+   "top": "Snowstorm leaves about 316,000 Puget Sound customers without power; repairs to take days",
+   "pm": 5
+  },
+  {
+   "date": "2026-12-20",
+   "disease": 0,
+   "cyber": 2,
+   "top": "CSG billing attack now hits TV and internet accounts: DISH cannot process account changes"
+  },
+  {
+   "date": "2026-12-19",
+   "disease": 1,
+   "cyber": 3,
+   "top": "Clade Ia mpox spread locally in Hamburg, the first such cluster outside Central Africa"
+  },
+  {
+   "date": "2026-12-18",
+   "disease": 1,
+   "cyber": 6,
+   "top": "Payment processor CSG Forte down nationwide since 16 Dec after a security incident"
+  }
+ ]
+}

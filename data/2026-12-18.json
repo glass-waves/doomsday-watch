@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T17:42:13-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 1,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 1,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "csg-forte-payments-outage",
+   "domain": "cyber",
+   "title": "Payment processor CSG Forte down nationwide since 16 Dec after a security incident",
+   "importance": 3,
+   "place": "Allen, Texas, United States",
+   "lat": 33.1,
+   "lon": -96.67,
+   "status": "confirmed",
+   "numbers": "Down since 16 Dec 22:25 PST; card, ACH and online bill pay all degraded; not restored at 18 Dec 17:15 PST",
+   "summary": "CSG Forte, which processes card and bank payments for many county and town governments, utilities and billers, has had nearly all services degraded since the evening of 16 Dec. Its status page has called it a security incident since 17 Dec, with outside cybersecurity firms engaged and a phased restoration continuing through the weekend. Counties in Missouri and towns on Long Island have stopped taking cards; residents are told to pay by cash or check.",
+   "why": "Online or card payments for local taxes, water or other bills may fail where the biller uses Forte; no Northwest biller has been named yet.",
+   "action": "If a bill payment by card fails this week, pay by check or in person rather than retrying, and check for late-fee waivers.",
+   "sources": [
+    {
+     "name": "CSG Forte status page",
+     "url": "https://status.forte.net/"
+    },
+    {
+     "name": "RiverheadLOCAL",
+     "url": "https://riverheadlocal.com/2026/12/18/outage-at-payment-processor-disrupts-credit-card-payments-at-some-riverhead-town-departments/"
+    },
+    {
+     "name": "KY3",
+     "url": "https://ky3.com/2026/12/18/greene-county-collector-is-unable-take-card-payments-due-issues-with-payment-processing-company"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "nemesiis-iis-mass-exploitation",
+   "domain": "cyber",
+   "title": "NemesIIS: mass exploitation of a Microsoft web-server flaw; US State Department takes systems offline",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-142748, patched 8 Dec, exploited from 9 Dec; 80+ US government bodies targeted (18 Dec)",
+   "summary": "A critical flaw (CVE-2026-142748) in ASP.NET on Microsoft IIS web servers lets an attacker run code with one request. Microsoft patched it on 8 Dec; exploitation began within hours of a public exploit on 9 Dec and CISA listed it as exploited. Researchers report more than 80 federal, state and local agencies targeted. The Justice Department pulled a legacy alert system and on 17 Dec the State Department took some systems offline, citing NemesIIS. Attackers steal server keys, so patched servers can stay compromised.",
+   "why": "Government and company web portals that run on IIS can go offline or leak data; ordinary Windows PCs are not the target.",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+    },
+    {
+     "name": "The Hill (State Department)",
+     "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/"
+    },
+    {
+     "name": "DataBreaches.net (Reuters memo)",
+     "url": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 3,
+   "id": "abbott-exact-sciences-breach",
+   "domain": "cyber",
+   "title": "Abbott cancer-diagnostics (Exact Sciences) breach: letters going out, SSNs and medical data exposed",
+   "importance": 3,
+   "place": "Madison, Wisconsin, United States",
+   "lat": 43.07,
+   "lon": -89.4,
+   "status": "confirmed",
+   "numbers": "14M+ affected per Dark Reading (17 Dec); intrusion 19 Jun to 8 Jul 2026; letters from 11 Dec",
+   "summary": "Abbott began mailing breach letters on 11 Dec to patients of its Cancer Diagnostics business, formerly Exact Sciences (maker of the Cologuard home test). Intruders were in its systems from about 19 Jun until found on 8 Jul 2026. The sample letter filed with California lists names and Social Security numbers, plus in some cases birth dates, insurance and claims details and medical information. Dark Reading puts the total above 14 million. Abbott offers 24 months of Kroll credit monitoring.",
+   "why": "Anyone who used a Cologuard or other Exact Sciences test could be affected and exposed to identity or medical fraud.",
+   "action": "If a letter from Abbott or Exact Sciences arrives, enroll in the free monitoring and consider a credit freeze.",
+   "sources": [
+    {
+     "name": "Abbott notice letter (California AG)",
+     "url": "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+    },
+    {
+     "name": "ABC6",
+     "url": "https://abc6onyourside.com/news/local/abbott-notifies-customers-of-data-breach-involving-personal-health-information-cancer-diagnostics-business-exact-sciences-june-july-systems-social-security-numbers-financial-account-direct-notifications-credit-monitoring-fraud-consultation-identity-theft"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 4,
+   "id": "seattle-measles-infant-dec",
+   "domain": "disease",
+   "title": "Measles in an unvaccinated King County infant, exposures in Madrona and SoDo, Seattle",
+   "importance": 2,
+   "place": "Seattle, Washington, United States",
+   "lat": 47.61,
+   "lon": -122.33,
+   "status": "confirmed",
+   "numbers": "1 case; Washington had 58 resident cases in 2026 before it (18 Dec)",
+   "summary": "Public Health Seattle and King County confirmed measles on 18 Dec in an infant too young for routine vaccination, likely infected while travelling within the US. The child visited several places in Madrona and SoDo while infectious; the county measles page lists them. Anyone exposed could fall ill from 18 Dec to 4 Jan.",
+   "why": "Measles exposure sites in Seattle neighbourhoods during the holidays.",
+   "action": "Check the exposure list on the King County measles page if you were in Madrona or SoDo this week.",
+   "sources": [
+    {
+     "name": "Public Health Seattle and King County",
+     "url": "https://publichealthinsider.com/2026/12/18/measles-case-in-king-county-infant-possible-exposures-in-madrona-and-sodo-neighborhoods-of-seattle/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 5,
+   "id": "cisco-asa-cve-2026-131524",
+   "domain": "cyber",
+   "title": "Cisco firewall VPN flaw rated 10.0 is being exploited; edge gear at many banks and hospitals",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-131524, CVSS 10; about 132,000 ASA/FTD hosts online (Censys); advisory 16 Dec",
+   "summary": "Cisco said on 16 Dec that attackers have exploited, since November, a flaw that gives root access to its ASA and Firepower Threat Defense firewalls through the VPN web server. Fixed in September releases; CISA and Australia's ASD confirm exploitation. Barracuda's email gateway and Fortinet FortiWeb have also had exploited flaws this week.",
+   "why": "These firewalls sit in front of many banks, utilities and hospitals; a breach there can lead to ransomware.",
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 6,
+   "id": "state-unemployment-systems-attacks",
+   "domain": "cyber",
+   "title": "Attacks on unemployment systems in at least 17 US states since 4 Dec; Washington and Oregon not named",
+   "importance": 2,
+   "place": "Washington, D.C., United States",
+   "lat": 38.9,
+   "lon": -77.04,
+   "status": "confirmed",
+   "numbers": "At least 17 states hit, 7+ portals offline (10 Dec); SC 2,400 and NJ 112 people with data accessed",
+   "summary": "Since 4 Dec attackers, reportedly using AI tools, have hit state unemployment portals; Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin had sites down. Officials report fraudulent claims and changed bank details. The Labor Department inspector general is investigating; CGI payroll systems in four states were also taken down.",
+   "why": "Benefit payments and claims can be delayed or diverted; no Northwest state has been named.",
+   "sources": [
+    {
+     "name": "KOMO (AP)",
+     "url": "https://komonews.com/news/nation-world/cyberattacks-hit-at-least-17-state-unemployment-systems-forcing-portals-offline"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 7,
+   "id": "quest-diagnostics-breach",
+   "domain": "cyber",
+   "title": "Quest Diagnostics breach exposed health data of 2.45 million patients",
+   "importance": 2,
+   "place": "Secaucus, New Jersey, United States",
+   "lat": 40.79,
+   "lon": -74.06,
+   "status": "confirmed",
+   "numbers": "2.45 million people (18 Dec); breach first disclosed in October",
+   "summary": "Quest Diagnostics, the national lab chain, confirmed on 18 Dec that a breach it disclosed in October exposed personal and medical information of about 2.45 million people.",
+   "why": "Quest runs patient service centres across Washington and Oregon; affected patients will get letters.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    }
+   ],
+   "card": false
+  }
+ ]
+}

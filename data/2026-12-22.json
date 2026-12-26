@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:00:03-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "advancedmd-outage",
+   "domain": "cyber",
+   "title": "AdvancedMD confirms an intruder; medical-office software to stay down a sixth day, no return date",
+   "importance": 3,
+   "place": "South Jordan, Utah, United States",
+   "lat": 40.56,
+   "lon": -111.95,
+   "status": "confirmed",
+   "numbers": "Offline since 17 Dec 07:08 MST; not expected back 22 Dec; about 13,000 practices (21 Dec 19:04 MST)",
+   "summary": "AdvancedMD now says it took its platform offline on 17 December after finding unauthorized activity in its systems. It had earlier spoken only of a security concern. A partial return planned for midday 21 December was withdrawn, and the company does not expect to be running on 22 December. When service does return, e-prescribing, insurance checks, claims and card payments will come back later than the rest. The company says it does not currently believe patient health information was involved, but the investigation is still open.",
+   "why": "Independent clinics across the US use it for records, scheduling and prescriptions, so a local doctor's office could be working on paper.",
+   "action": "If your clinic uses AdvancedMD, phone ahead for refills and appointments instead of relying on the patient portal.",
+   "update": {
+    "was": "Offline over an unspecified security concern, expected back after 20 December",
+    "now": "Unauthorized activity confirmed, two return targets missed, sixth day offline with no date",
+    "why": "The company has confirmed an intrusion, and an outage expected to last days has no end date"
+   },
+   "sources": [
+    {
+     "name": "AdvancedMD resource center",
+     "url": "https://info.advancedmd.com/security-concern-resource-center.html"
+    },
+    {
+     "name": "AdvancedMD status page",
+     "url": "https://status.advancedmd.com/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "us-mpox-clade-ib",
+   "domain": "disease",
+   "title": "CDC alert: clade Ib mpox now spreads within the United States, mostly without travel links",
+   "importance": 2,
+   "place": "Chicago, Illinois, United States",
+   "lat": 41.88,
+   "lon": -87.63,
+   "status": "confirmed",
+   "numbers": "More than 360 cases in 31 states and Puerto Rico since Nov 2024; over 300 since June 2026; 0 deaths (21 Dec)",
+   "summary": "A CDC health advisory of 21 December counts more than 360 laboratory-confirmed clade Ib mpox cases since November 2024, over 300 of them since June 2026. As of November, most new cases had no international travel, and clade Ib is overtaking the older clade IIb. CDC reports no deaths and mostly mild illness, but has not yet determined whether severity differs from clade IIb. It rates the risk to the general population as low. The map point is Chicago, one of several places with local cases.",
+   "why": "A strain that first reached the US with travellers now passes between people there, through close contact including sex.",
+   "action": "People with a risk factor for mpox can check that they have had both JYNNEOS vaccine doses.",
+   "sources": [
+    {
+     "name": "CDC Health Alert Network advisory 00535, 21 Dec",
+     "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+    },
+    {
+     "name": "CDC, monkeypox situation summary",
+     "url": "https://www.cdc.gov/monkeypox/situation-summary/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "multicare-tacoma-microsoft-servers",
+   "domain": "cyber",
+   "title": "MultiCare and the City of Tacoma had systems knocked out on 10 December; patient services are back",
+   "importance": 2,
+   "place": "Tacoma, Washington, United States",
+   "lat": 47.25,
+   "lon": -122.44,
+   "status": "confirmed",
+   "numbers": "MyChart, virtual visits and online bill payment back by 11 Dec; no data theft found by either (11 Dec)",
+   "summary": "Not new, but not reported here before. MultiCare took several Microsoft servers offline after suspicious activity, which cut off MyChart and virtual visits; these were restored by 11 December and hospitals stayed open. Tacoma's website and some internal systems failed on 10 December, and the city suspected a developing threat involving Microsoft. Both said they had no sign that data was taken. No link between the two incidents has been established.",
+   "why": "MultiCare is a large hospital and clinic network in Washington, and both incidents hit local services directly.",
+   "sources": [
+    {
+     "name": "KIRO 7",
+     "url": "https://www.kiro7.com/news/local/tacoma-website-back-online-after-cybersecurity-incident-multicare-restores-patient-services/DOMYVZZV3FFJPFZNEU42YSBU6I/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/local/tacoma-website-back-online/4311105"
+    },
+    {
+     "name": "KOMO News",
+     "url": "https://komonews.com/news/local/tacoma-government-websites-suffer-apparent-cybersecurity-incident-scope-unknown"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "king-county-measles-children-dec22",
+   "domain": "disease",
+   "title": "Two more measles cases in King County children, unrelated to last week's infant case",
+   "importance": 2,
+   "place": "Renton, Washington, United States",
+   "lat": 47.48,
+   "lon": -122.21,
+   "status": "confirmed",
+   "numbers": "2 linked cases; Washington had 59 resident cases in 2026 before them (22 Dec)",
+   "summary": "Public Health - Seattle & King County reported on 22 December two confirmed cases in unvaccinated children who are relatives. One was exposed overseas, went undiagnosed in early December and probably infected the other. They visited several healthcare facilities in Seattle and Renton before diagnosis. Neither is connected to the infant reported on 18 December, so this is a second, separate introduction.",
+   "why": "Measles is highly contagious, and people without immunity may have been exposed at Seattle and Renton healthcare facilities this month.",
+   "action": "Check the county's list of exposure places and times; anyone exposed and not immune would most likely fall ill between 20 December and 4 January.",
+   "sources": [
+    {
+     "name": "Public Health - Seattle & King County",
+     "url": "https://publichealthinsider.com/2026/12/22/two-new-measles-cases-identified-in-king-county-children/"
+    },
+    {
+     "name": "King County measles page (exposure list)",
+     "url": "https://kingcounty.gov/en/dept/dph/health-safety/disease-illness/measles"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 5,
+   "id": "usps-cabal-intrusion",
+   "domain": "cyber",
+   "title": "US Postal Service confirms a contained cyber intrusion; a gang's claim of stolen customer data is unproven",
+   "importance": 2,
+   "place": "Washington, D.C., United States",
+   "lat": 38.9,
+   "lon": -77.04,
+   "status": "confirmed",
+   "numbers": "No count of people or records given; USPS says its systems are operational (22 Dec)",
+   "summary": "USPS said on 22 December that it found suspicious activity, contained it, and sees no sign of a widespread attack on its systems, which it says remain available through the holidays. An extortion group calling itself The Cabal claims to have taken customer, employee and financial data and has posted a sample. USPS has not confirmed any theft and has not said when the intrusion happened.",
+   "why": "Nearly every US household uses the Postal Service, so a confirmed theft of customer records could be wide; for now mail service is reported as normal.",
+   "sources": [
+    {
+     "name": "CyberScoop, with USPS statement",
+     "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-22T17:30:03-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

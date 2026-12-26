@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:00:02-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "blackboard-lms-shutdown",
+   "domain": "cyber",
+   "title": "Blackboard, course software used by many colleges, taken offline worldwide over a security incident",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "Offline since about 04:47 EST 26 Dec; company cites 980+ institutions in 70+ countries; no return date",
+   "summary": "Blackboard said at 04:47 EST on 26 December that it was taking its learning platform offline as a precaution while it investigates a security incident. It has not said whether anyone got in or whether data was taken, and promised an update by noon EST. The colleges named in reports so far are in Belgium, where students are preparing for exams. No US college has been named in the reports found.",
+   "why": "US colleges also use Blackboard, so students may be unable to reach courses, and accounts hold student data.",
+   "sources": [
+    {
+     "name": "Blackboard status page",
+     "url": "https://status.blackboard.com/"
+    },
+    {
+     "name": "CASRAI",
+     "url": "https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 2,
+   "id": "west-kelowna-city-breach",
+   "domain": "cyber",
+   "title": "West Kelowna, B.C.: city's online tax and utility accounts to stay offline until January after a breach",
+   "importance": 2,
+   "place": "West Kelowna, British Columbia, Canada",
+   "lat": 49.86,
+   "lon": -119.58,
+   "status": "confirmed",
+   "numbers": "3 online services and the automated bulk water station offline (24 Dec); no data taken, per the city",
+   "summary": "The city said on 24 December that its online property tax and utility accounts, mapping and development applications will stay offline until January after a mid-December breach. Its bulk water station is being run by hand at set times. The city says water, fire and police services are not affected, and that its investigation so far shows no personal information was compromised.",
+   "why": "A Northwest city government has lost online services for weeks, though essential services are running.",
+   "sources": [
+    {
+     "name": "City of West Kelowna",
+     "url": "https://www.westkelownacity.ca/news/posts/online-services-remain-offline-until-january/"
+    }
+   ],
+   "card": false
+  }
+ ]
+}

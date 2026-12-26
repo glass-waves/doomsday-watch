@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T07:00:05-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "hamburg-mpox-clade-ia",
+   "domain": "disease",
+   "title": "Clade Ia mpox spread locally in Hamburg, the first such cluster outside Central Africa",
+   "importance": 2,
+   "place": "Hamburg, Germany",
+   "lat": 53.55,
+   "lon": 9.99,
+   "status": "confirmed",
+   "numbers": "5 cases, 3 hospitalised, 0 deaths; onsets 18-27 Oct; no secondary cases among contacts (16 Dec)",
+   "summary": "WHO reported on 18 Dec that five people in Hamburg and Schleswig-Holstein had clade Ia mpox with onsets 18 to 27 October. The first was a woman who fell ill three days after arriving from Central Africa. Three of the four men reported contact with a sex worker in Hamburg's red-light district. For the fourth man, WHO had no exposure information. The genomes were closely related and show earlier person-to-person spread. All recovered, and WHO says no further cases had been found among contacts as of 16 Dec. WHO rates the global risk as low.",
+   "why": "Clade Ia is the more severe mpox lineage, and this is its first documented local spread through sexual contact outside Central Africa.",
+   "sources": [
+    {
+     "name": "WHO Disease Outbreak News 2026-DON633",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+    },
+    {
+     "name": "Avian Flu Diary",
+     "url": "https://afludiary.blogspot.com/2026/12/who-don-mpox-clade-ia-germany.html"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 2,
+   "id": "turntag-us-water-plc-attacks",
+   "domain": "cyber",
+   "title": "Malware that hit 100+ US water utilities in July detailed; boil-water notices and plant shutdowns",
+   "importance": 2,
+   "place": "Washington, D.C., United States (utilities in 12+ states)",
+   "lat": 38.9,
+   "lon": -77.04,
+   "status": "confirmed",
+   "numbers": "~2,000 MicroLogix + ~300 CompactLogix controllers, 100+ water utilities, 12+ states (Dragos, 9 Dec)",
+   "summary": "Dragos named the tool TURNTAG (9 Dec) and its operator STRUVITE. Attacks on 26-31 Jul altered internet-exposed Rockwell controllers at over a hundred US water utilities; some switched to manual operation, issued boil-water advisories or shut plants. It needs no exploit or password. FBI and CISA issued alerts; US officials have linked the activity to Iran, which Dragos has not corroborated. No new wave is reported; no Northwest utility has been named. Fresh coverage on 19 Dec.",
+   "why": "Small municipal water systems in the Northwest use the same exposed controllers.",
+   "sources": [
+    {
+     "name": "Dragos",
+     "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "spokane-colleges-breach",
+   "domain": "cyber",
+   "title": "Community Colleges of Spokane take systems offline after a computer security breach",
+   "importance": 2,
+   "place": "Spokane, Washington, United States",
+   "lat": 47.66,
+   "lon": -117.43,
+   "status": "confirmed",
+   "numbers": "Systems offline from 14 Dec; whether personal data was taken not yet known",
+   "summary": "The college district took its systems offline after a breach detected on Monday 14 Dec. The chancellor said the extent, and whether personal data was accessed, is still being worked out; Canvas and registration stayed up, and full service is expected before next quarter. No attacker has been named.",
+   "why": "Students, staff and applicants in eastern Washington may later receive breach notices.",
+   "sources": [
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/14/spokane-colleges-take-systems-offline-following-mo/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "bank-of-canada-cash-warning",
+   "domain": "cyber",
+   "title": "Bank of Canada governor, in Vancouver, urges households to keep cash for a cyberattack on payments",
+   "importance": 2,
+   "place": "Vancouver, British Columbia, Canada",
+   "lat": 49.28,
+   "lon": -123.12,
+   "status": "confirmed",
+   "numbers": "Warning only, no outage (15 Dec)",
+   "summary": "Tiff Macklem said on 15 Dec in Vancouver that outages of payment systems are likely as AI-assisted attacks grow and that people should keep some cash at home; later coverage (18 Dec) reports him saying systems could be down for days. Federal preparedness advice in Canada the same week said the same. It is a warning, not an event; several governments have issued household preparedness advice this autumn.",
+   "why": "A card or bank outage of days would reach Northwest households the same way; the CSG Forte outage is in its third day.",
+   "action": "Keeping a few days of cash at home covers a card or bank outage.",
+   "sources": [
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/privacy-and-data-security/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks"
+    },
+    {
+     "name": "Fortune (background, 5 Dec)",
+     "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
+    }
+   ],
+   "card": false
+  }
+ ]
+}
