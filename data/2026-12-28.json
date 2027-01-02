@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T07:00:00-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "lowes-spectrum-card-skimmer",
+   "domain": "cyber",
+   "title": "Card-stealing code ran on Lowe's online checkout in mid-December; also found on Spectrum's site",
+   "importance": 3,
+   "place": "Mooresville, North Carolina, United States",
+   "lat": 35.58,
+   "lon": -80.81,
+   "status": "reported",
+   "numbers": "Lowe's, Spectrum, VEVOR plus 64 other sites since September (InfoHawk, 17 Dec); no count of cards taken",
+   "summary": "Two security firms, InfoHawk and Report URI, found the code. Report URI placed a test order at Lowe's on 15 December and saw the name, address, card number and security code sent to an attacker. It dates the altered file to 15 December; InfoHawk believes the code was active from 12 December. The code is gone from Lowe's and Spectrum. Whether real shoppers' cards were taken is not known, and no statement from either company was found.",
+   "why": "Lowe's and Spectrum serve households across the US, and anyone who paid by card on lowes.com in those days may be exposed.",
+   "action": "If you typed a card number into lowes.com from 12 to 15 December, ask the card issuer about replacing it and check statements.",
+   "sources": [
+    {
+     "name": "Report URI",
+     "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/"
+    },
+    {
+     "name": "InfoHawk",
+     "url": "https://www.infohawk.com/news/2026-12-17-update-skimmers"
+    },
+    {
+     "name": "Credit Union Daily",
+     "url": "https://thecudaily.com/hackers-have-reportedly-planted-card-skimming-software-on-hundreds-of-websites/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "frost-bank-outage",
+   "domain": "cyber",
+   "title": "Texas: Frost Bank's app and website went down on Sunday; the bank has given no cause",
+   "importance": 2,
+   "place": "San Antonio, Texas, United States",
+   "lat": 29.42,
+   "lon": -98.49,
+   "status": "confirmed",
+   "numbers": "Down from about 14:00 PST 27 Dec; an outage tracker still showed it open at 05:28 PST 28 Dec",
+   "summary": "The bank told customers on Sunday night that a service disruption was blocking its app, website and other online features. It has not said when service will return, and nobody has reported an attack. Whether cards and cash machines are affected has not been stated.",
+   "why": "Frost operates in Texas, so a Northwest household is affected only if it banks there or if a shared supplier is at fault.",
+   "sources": [
+    {
+     "name": "Hyperlocal Loop, quoting the bank",
+     "url": "https://hyperlocalloop.com/frost-bank-reports-online-banking-outage-for-san-antonio-customers/"
+    },
+    {
+     "name": "Outage.com",
+     "url": "https://www.outage.com/frost-bank/outages/2026-12-27"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "vimo-health-exchange-breach",
+   "domain": "cyber",
+   "title": "Break-in at a vendor took nine state health insurance marketplaces offline, Oregon's among them",
+   "importance": 2,
+   "place": "Salem, Oregon, United States",
+   "lat": 44.94,
+   "lon": -123.04,
+   "status": "confirmed",
+   "numbers": "9 state marketplaces offline from 10 Dec; data exposed for 63,126 in Illinois and about 41,000 in Nevada (17 Dec)",
+   "summary": "Vimo, which runs the enrollment sites, shut them down on 10 December. Oregon's was back within days, and the state said on 14 December it had found no evidence that customer information was compromised. Illinois and Nevada later confirmed that personal data was accessed.",
+   "why": "Oregon residents buy coverage through this system; the cutoff for a 1 January start is 31 December.",
+   "sources": [
+    {
+     "name": "Willamette Week",
+     "url": "https://www.wweek.com/news/health/2026/12/14/oregons-new-obamacare-health-insurance-exchange-back-online-after-outage/"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/incidents/profiles/vimo-inc-2026-01/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "us-banks-suspect-china-ai-attacks",
+   "domain": "cyber",
+   "title": "Large US banks privately suspect China and other states behind a wave of AI-driven attacks, WSJ reports",
+   "importance": 2,
+   "place": "New York, New York, United States",
+   "lat": 40.71,
+   "lon": -74.01,
+   "status": "reported",
+   "numbers": "Several megabanks, none named; no customer outage or loss reported (18 Dec)",
+   "summary": "The Wall Street Journal cited unnamed people. The attackers appear mostly to be gathering intelligence, though some may be preparing to disrupt the financial system in a conflict. US authorities have not confirmed the attribution, and China's embassy denies supporting hacking.",
+   "why": "A successful attack on a large bank could interrupt payments and account access for US households.",
+   "sources": [
+    {
+     "name": "The Next Web, on the WSJ report",
+     "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+    },
+    {
+     "name": "CEO Economy",
+     "url": "https://ceoeconomy.com/article/us-megabanks-privately-link-china-other-states-to-ai-powered-cyberatta"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 5,
+   "id": "oregon-digital-disruption-warning",
+   "domain": "cyber",
+   "title": "Oregon's emergency agency tells residents to prepare for digital disruptions; no specific threat given",
+   "importance": 2,
+   "place": "Salem, Oregon, United States",
+   "lat": 44.94,
+   "lon": -123.04,
+   "status": "reported",
+   "numbers": "General warning, no named threat or date (reported 24 Dec)",
+   "summary": "The bulletin, seen only through a secondary report, says cyberattacks and vendor failures could interrupt banking, phones and utilities. Canada's government has published a two-page household checklist for the same risk.",
+   "why": "It covers services that Pacific Northwest households use every day.",
+   "action": "The Canadian checklist suggests a second way to pay, a little cash in small bills, and key phone numbers on paper.",
+   "sources": [
+    {
+     "name": "Government of Canada checklist (PDF)",
+     "url": "https://www.cyber.gc.ca/sites/default/files/digital-disruption-checklist.pdf"
+    },
+    {
+     "name": "News USA Today, on the Oregon bulletin",
+     "url": "https://news-usa.today/oregon-department-emergency-management-warns-residents-prepare-digital-disruptions/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 6,
+   "id": "sonicwall-sma1000-cve-2026-152654",
+   "domain": "cyber",
+   "title": "US cyber agency lists a critical flaw in SonicWall remote-access gear as exploited",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-152654, CVSS 9.8; added to CISA's exploited list 28 Dec; no victims or counts published",
+   "summary": "CISA added the flaw to its list of exploited vulnerabilities on 28 December and gave federal agencies until 31 December to fix it. It lets someone with no password read and change settings on SMA 1000 appliances, which organisations use to give staff remote access. SonicWall released a fix by 17 December and at that time called exploitation suspected, with no customer harm confirmed. Neither has said who is behind it or who was hit.",
+   "why": "Break-ins through remote-access gear like this are a common first step in attacks that take hospitals, local governments and companies offline.",
+   "sources": [
+    {
+     "name": "CISA exploited vulnerabilities catalog",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654"
+    },
+    {
+     "name": "SonicWall product notice",
+     "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "nyc-listeria-2026",
+   "domain": "disease",
+   "title": "New York City warns doctors of a rise in listeria: 38 cases and 11 deaths since August",
+   "importance": 2,
+   "place": "New York City, New York, United States",
+   "lat": 40.71,
+   "lon": -74.01,
+   "status": "confirmed",
+   "numbers": "38 cases, 11 deaths since 1 Aug 2026, against 22 cases, 1 death in Aug-Dec 2025 (28 Dec)",
+   "summary": "New York City has recorded 38 listeria infections since 1 August, against 22 in August to December 2025, and 11 deaths against one, according to a health department advisory dated 28 December. Two clusters linked to health care were found by genome sequencing, and 12 patients may have been exposed in a hospital or care home. The cause is still being investigated and no food has been named. Of the cases, 23 were in people aged 65 or older and 4 were linked to pregnancy.",
+   "why": "Listeria spreads mainly through food, so if a widely sold product is behind the rise, cases could appear in other states; none are mentioned so far.",
+   "action": "Anyone pregnant, 65 or older, or with weak immunity should avoid unheated deli meat, premade deli salads and raw-milk products.",
+   "sources": [
+    {
+     "name": "NYC Health Department, 2026 Health Advisory 28",
+     "url": "https://www.nyc.gov/assets/doh/downloads/pdf/han/advisory/2026/han-advisory-28-listeria.pdf"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 8,
+   "id": "canadian-blood-services-incident",
+   "domain": "cyber",
+   "title": "Canadian Blood Services appeals for walk-in donors after a cyber incident took booking offline",
+   "importance": 2,
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.42,
+   "lon": -75.7,
+   "status": "confirmed",
+   "numbers": "Online booking offline since the 21 Dec incident; no return date; hospitals have the blood they need (28 Dec)",
+   "summary": "Canadian Blood Services took its online booking offline after unauthorized network access on 21 December, and on 28 December asked donors to walk in this week. It says hospitals have the blood products they need, but a long collection problem could strain the national inventory. It has found no evidence that personal health information was compromised.",
+   "why": "It supplies hospitals in British Columbia; no effect on US blood supplies is reported.",
+   "sources": [
+    {
+     "name": "Canadian Blood Services",
+     "url": "https://at.blood.ca/updates/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 9,
+   "id": "halopsa-halo2shell",
+   "domain": "cyber",
+   "title": "Attackers are breaking into HaloPSA, software that IT support firms use to manage their clients",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "Some self-hosted servers exploited, count not given; security firm Huntress saw 1 organization hit (28 Dec)",
+   "summary": "Halo said on 28 December that some unpatched customer-run servers have been exploited, a day after attack code was published. It told those customers to go offline and patch. Servers that Halo hosts itself are patched, with no compromise found. No knock-on outage at an IT firm's clients has been reported.",
+   "why": "IT support firms hold passwords for many small businesses, clinics and local governments, so one break-in can spread to their clients.",
+   "sources": [
+    {
+     "name": "Halo status page",
+     "url": "https://status.haloservicesolutions.com/"
+    },
+    {
+     "name": "Huntress",
+     "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 10,
+   "id": "cuba-strikes-flight-disruption",
+   "domain": "cyber",
+   "title": "US strikes on Cuba close its airspace to US airlines; Miami flights cancelled",
+   "importance": 2,
+   "place": "Miami, Florida, United States",
+   "lat": 25.79,
+   "lon": -80.29,
+   "status": "confirmed",
+   "numbers": "Over 120 Miami flights cancelled and 240 delayed by 12:30 EST 28 Dec; ban runs to 09:00 EST 29 Dec",
+   "summary": "After US strikes on Cuba on 28 December, the FAA barred US airlines from Cuban airspace and extended the ban to 09:00 EST on 29 December. FlightAware counted more than 120 cancellations at Miami by 12:30 EST. Other airlines are rerouting around Cuba, with longer flights to the Caribbean and Latin America.",
+   "why": "Trips through Miami or to the Caribbean may be cancelled or delayed; no Northwest airport is named.",
+   "sources": [
+    {
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/Travel/wireStory/travel-disruptions-deepen-caribbean-after-us-attacks-cuba-139213969"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-28T17:30:01-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

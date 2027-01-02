@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:00:05-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "proliance-surgeons-breach",
+   "domain": "cyber",
+   "title": "Proliance Surgeons breach in Washington: 1.69 million state residents affected, some with SSNs exposed",
+   "importance": 3,
+   "place": "Seattle, Washington, United States",
+   "lat": 47.61,
+   "lon": -122.33,
+   "status": "confirmed",
+   "numbers": "1,689,801 Washington residents (WA attorney general list, 1 Dec); 1,950,798 in all, per a claims site",
+   "summary": "The surgical group found an intruder on its network on 2 September and mailed letters from the week of 9 November. This is not new, but it has not been on this page before. Patient data includes names, birth dates, and medical and insurance information. Social Security numbers were involved for some people, and for employees and contractors. It is separate from the group's 2023 breach.",
+   "why": "The state's count equals roughly one in five Washington residents, and medical and identity data can be used for fraud.",
+   "action": "If you got a letter saying your Social Security number was involved, enroll in the free monitoring within 90 days of the letter's date; the earliest windows close in early February.",
+   "sources": [
+    {
+     "name": "Proliance Surgeons notice",
+     "url": "https://proliancesurgeons.com/notice-of-data-security-incident/"
+    },
+    {
+     "name": "Washington attorney general breach list",
+     "url": "https://www.atg.wa.gov/data-breach-notifications"
+    },
+    {
+     "name": "ClaimDepot",
+     "url": "https://www.claimdepot.com/data-breach/proliance-surgeons-2026-12"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "caselle-utility-billing-incident",
+   "domain": "cyber",
+   "title": "City billing software break-in reaches Oregon and Idaho: Silverton and Star cannot take card payments",
+   "importance": 3,
+   "place": "Silverton, Oregon, United States",
+   "lat": 45.01,
+   "lon": -122.78,
+   "status": "confirmed",
+   "numbers": "At least 15 customers in 8 states, including 1 in Oregon and 2 in Idaho (DysruptionHub, 29 Dec)",
+   "summary": "Silverton, Oregon said on 28 December it cannot take card payments online or in its office because of the Caselle disruption. Star Sewer & Water District in Idaho said on 29 December its payment portal, billing and some payroll functions are down; it has extended due dates and waived late fees. St. Anthony, Idaho is also reported affected. Neither Northwest notice says whether customer data was accessed. Cities in Iowa and Illinois say utility account details were. No return date is given.",
+   "why": "Households in these towns cannot pay water and sewer bills by card, and other Northwest towns use the same software.",
+   "action": "Star customers can pay by cash or check; customers elsewhere should check their city's own website before paying.",
+   "update": {
+    "was": "Payment outages reported by cities in Illinois, Iowa, Colorado and Tennessee",
+    "now": "Eight states, with Oregon and Idaho utilities among them, and customer data accessed in Iowa and Illinois",
+    "why": "it has reached the Northwest, and access to customer data is now reported"
+   },
+   "sources": [
+    {
+     "name": "City of Silverton",
+     "url": "https://www.silvertonoregon.gov/CivicAlerts.aspx?AID=21"
+    },
+    {
+     "name": "Star Sewer & Water District",
+     "url": "https://www.starswd.com/AlertCenter.aspx?AID=Payment-Portal-and-Utility-Account-Acces-4"
+    },
+    {
+     "name": "DysruptionHub incident profile",
+     "url": "https://dysruptionhub.com/incidents/profiles/caselle-inc-2026-01/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 3,
+   "id": "eztaxreturn-breach",
+   "domain": "cyber",
+   "title": "ezTaxReturn breach exposed Social Security numbers and W-2 wage data; 2.6 million people affected",
+   "importance": 3,
+   "place": "United States",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "About 2.6 million people (Oregon DOJ and Wisconsin DATCP listings, 29 Dec); breach dated 10 Dec",
+   "summary": "Wisconsin's consumer protection agency now lists what was accessed at the online tax filing service: names, Social Security numbers, W-2 wage and income information, and tax documents. It dates the breach to 10 December and public notice to 21 December. The cause has not been given, and no public statement from the company was found.",
+   "why": "A Social Security number with W-2 data is what a criminal needs to file a false tax return in someone's name, weeks before filing season.",
+   "action": "If you have used ezTaxReturn, freeze your credit and get an IRS Identity Protection PIN before filing; the IRS rejects e-filed returns without it.",
+   "update": {
+    "was": "2.6 million people, with the kind of data not stated",
+    "now": "Social Security numbers, W-2 data and tax documents listed as accessed",
+    "why": "the data is now known to be the kind used for tax and identity fraud"
+   },
+   "sources": [
+    {
+     "name": "Wisconsin DATCP breach list",
+     "url": "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx"
+    },
+    {
+     "name": "Oregon DOJ breach list",
+     "url": "https://justice.oregon.gov/consumer/databreach/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 4,
+   "id": "p7-iphone-stealer",
+   "domain": "cyber",
+   "title": "Thousands of iPhones on outdated software infected by password-stealing code from fake video sites",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "reported",
+   "numbers": "Thousands of iPhones in 90+ countries; at least 107 fake sites live on 22 Dec (iVerify, 29 Dec)",
+   "summary": "Security firm iVerify reported on 29 December that a program it calls P7 takes passwords, crypto wallet data and WeChat messages. It targets iOS 18.0 to 18.7.1 and uses an attack kit derived from DarkSword, covered here earlier. Fake short-drama and book sites carry the code. A second program hits older phones on iOS 13.7 to 17.2.1. The count covers both. The text names Vietnam, Mexico, France and Germany among the countries hit; no US figure was found.",
+   "why": "An iPhone that has not been updated could be infected by visiting one of these sites.",
+   "action": "Install the latest iPhone update: iOS 27.3.1, or iOS 18.7.13, 16.7.16 or 15.8.8 on older models.",
+   "sources": [
+    {
+     "name": "iVerify",
+     "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 5,
+   "id": "spokane-colleges-breach",
+   "domain": "cyber",
+   "title": "Spokane's community colleges delay winter classes a week, to 11 January, after computer breach",
+   "importance": 2,
+   "place": "Spokane, Washington, United States",
+   "lat": 47.66,
+   "lon": -117.43,
+   "status": "reported",
+   "numbers": "Around 20,000 students; start moved from the week of 4 Jan to 11 Jan (KXLY, 23 Dec)",
+   "summary": "Systems were taken offline from 14 December, and online registration was shut down for part of that time. KXLY reported on 23 December that classes will start on 11 January for all students and the quarter will still end on 25 March. No theft of personal data has been confirmed and no cause given.",
+   "why": "Students in the Spokane area start late and may still have trouble registering.",
+   "update": {
+    "was": "Systems taken offline on 14 December",
+    "now": "The start of winter quarter is delayed a week for all students",
+    "why": "a shutdown first expected to last days has moved the academic calendar"
+   },
+   "sources": [
+    {
+     "name": "KXLY",
+     "url": "https://www.kxly.com/news/spokane-community-colleges-delay-winter-quarter-due-to-cybersecurity-incident/article_e0326ac5-5be1-4137-933a-8b50486c597f.html"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 6,
+   "id": "gobhi-binti-breach",
+   "domain": "cyber",
+   "title": "Eastern Oregon mental health agency says client records were exposed in a software vendor breach",
+   "importance": 3,
+   "place": "Eastern Oregon, United States",
+   "lat": 45.67,
+   "lon": -118.79,
+   "status": "confirmed",
+   "numbers": "No count of people given; agency serves 12 Oregon counties (30 Dec)",
+   "summary": "Greater Oregon Behavioral Health disclosed on 30 December that an intruder reached records held by its software vendor, Binti, on 10 August. Those affected received behavioral rehabilitation services or applied to be foster parents for those clients. The records include diagnoses, treatment, medication, substance use and child abuse or neglect history, and a few Social Security and driver's license numbers. Binti cut off access on 13 August and could not confirm whether anything was copied. It told the agency on 2 November.",
+   "why": "The agency covers 12 counties in eastern and central Oregon, from Hood River to Malheur, and the records are among the most sensitive kind.",
+   "action": "Clients and foster parent applicants can ask about the free year of credit monitoring at 866-675-2006.",
+   "sources": [
+    {
+     "name": "East Oregonian",
+     "url": "https://eastoregonian.com/2026/12/30/greater-oregon-behavioral-health-reports-data-breach-of-client-information/"
+    },
+    {
+     "name": "KPTV",
+     "url": "https://www.kptv.com/2026/12/30/data-breach-exposes-oregon-behavioral-health-records/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "baylor-scott-white-breach",
+   "domain": "cyber",
+   "title": "Texas hospital system Baylor Scott & White: breach affects nearly 8 million Texans",
+   "importance": 3,
+   "place": "Dallas, Texas, United States",
+   "lat": 32.78,
+   "lon": -96.8,
+   "status": "confirmed",
+   "numbers": "7,972,996 Texas residents (Texas attorney general filing, 30 Dec); total across all states not confirmed",
+   "summary": "Baylor Scott & White Health says an intruder took personal information from its systems between 7 and 11 November. It includes names, birth dates and contact details, and Social Security numbers may have been exposed for some people; the reports do not say how many. The Texas attorney general's list, published 30 December, shows 7,972,996 Texans affected. The health system says its medical records system was not affected and patient care was not disrupted.",
+   "why": "Anyone treated there while living in or visiting Texas may be included, and Social Security numbers can be used to open accounts.",
+   "action": "Former patients can call 844-918-7020; those whose Social Security numbers may be exposed are offered free credit monitoring.",
+   "sources": [
+    {
+     "name": "CBS Texas",
+     "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+    },
+    {
+     "name": "ClaimDepot, citing the Texas attorney general filing",
+     "url": "https://www.claimdepot.com/data-breach/baylor-scott-white-2026-12"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 8,
+   "id": "nsa-encryption-algorithms-warning",
+   "domain": "cyber",
+   "title": "US agencies say some widely used encryption methods should be replaced now; no attack reported",
+   "importance": 2,
+   "place": "Washington, D.C., United States",
+   "lat": 38.9,
+   "lon": -77.04,
+   "status": "confirmed",
+   "numbers": "4 families of algorithms named; no known use by attackers (30 Dec)",
+   "summary": "The NSA and other US agencies on 30 December named encryption methods, including elliptic curves other than two stronger standard ones, that organizations should move away from, some of them immediately. The warning follows mathematical findings by AI labs. Officials did not say whether any adversary has used them. An earlier statement in December said there was no immediate, widespread threat.",
+   "why": "These methods help protect websites, software updates and remote logins; the fixes fall to companies, not households.",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    },
+    {
+     "name": "UK NCSC",
+     "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-30T17:30:00-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

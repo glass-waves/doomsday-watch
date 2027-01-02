@@ -1,0 +1,125 @@
+{
+ "updated": "2027-01-02T07:00:03-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-01-02",
+   "disease": 1,
+   "cyber": 2,
+   "top": "Qatar halts oil and gas loading after new strikes on Iran; Iran bars tankers from Gulf terminals"
+  },
+  {
+   "date": "2027-01-01",
+   "disease": 2,
+   "cyber": 1,
+   "top": "iPhones and Macs without Apple's 21 December update can have traffic read on a hostile Wi-Fi network",
+   "pm": 1
+  },
+  {
+   "date": "2026-12-31",
+   "disease": 1,
+   "cyber": 6,
+   "top": "Urumqi MERS: a patient's relative with no symptoms tests positive for antibodies",
+   "pm": 3
+  },
+  {
+   "date": "2026-12-30",
+   "disease": 0,
+   "cyber": 8,
+   "top": "Proliance Surgeons breach in Washington: 1.69 million state residents affected, some with SSNs exposed",
+   "pm": 3
+  },
+  {
+   "date": "2026-12-29",
+   "disease": 0,
+   "cyber": 7,
+   "top": "Wyoming declares an emergency after four cyber incidents in December; personal data was stolen",
+   "pm": 5
+  },
+  {
+   "date": "2026-12-28",
+   "disease": 1,
+   "cyber": 9,
+   "top": "Card-stealing code ran on Lowe's online checkout in mid-December; also found on Spectrum's site",
+   "pm": 5
+  },
+  {
+   "date": "2026-12-27",
+   "disease": 0,
+   "cyber": 3,
+   "top": "OregonSaves breach exposed records of over 650,000 people, including many who had opted out",
+   "pm": 0
+  },
+  {
+   "date": "2026-12-26",
+   "disease": 0,
+   "cyber": 4,
+   "top": "Windstorm cut power to about 53,000 east of Seattle; utility warns repairs could take days",
+   "pm": 2
+  },
+  {
+   "date": "2026-12-25",
+   "disease": 1,
+   "cyber": 5,
+   "top": "PointClickCare, records software for many US nursing homes, shut down after suspicious activity",
+   "pm": 3
+  },
+  {
+   "date": "2026-12-24",
+   "disease": 1,
+   "cyber": 4,
+   "top": "Measles case with no known source at a Tukwila, Washington elementary school",
+   "pm": 4
+  },
+  {
+   "date": "2026-12-23",
+   "disease": 0,
+   "cyber": 7,
+   "top": "OhioHealth breach exposed data on about 3 million patients and clinicians, some with SSNs",
+   "pm": 4
+  },
+  {
+   "date": "2026-12-22",
+   "disease": 2,
+   "cyber": 3,
+   "top": "AdvancedMD confirms an intruder; medical-office software to stay down a sixth day, no return date",
+   "pm": 2
+  },
+  {
+   "date": "2026-12-21",
+   "disease": 0,
+   "cyber": 9,
+   "top": "Snowstorm leaves about 316,000 Puget Sound customers without power; repairs to take days",
+   "pm": 5
+  },
+  {
+   "date": "2026-12-20",
+   "disease": 0,
+   "cyber": 2,
+   "top": "CSG billing attack now hits TV and internet accounts: DISH cannot process account changes"
+  },
+  {
+   "date": "2026-12-19",
+   "disease": 1,
+   "cyber": 3,
+   "top": "Clade Ia mpox spread locally in Hamburg, the first such cluster outside Central Africa"
+  },
+  {
+   "date": "2026-12-18",
+   "disease": 1,
+   "cyber": 6,
+   "top": "Payment processor CSG Forte down nationwide since 16 Dec after a security incident"
+  }
+ ]
+}

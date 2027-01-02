@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:00:05-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "apple-tls-cve-2026-114015",
+   "domain": "cyber",
+   "title": "iPhones and Macs without Apple's 21 December update can have traffic read on a hostile Wi-Fi network",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-114015; no confirmed attacks; public test tool out (1 Jan)",
+   "summary": "Apple fixed the flaw on 21 December. Its advisory says an attacker positioned on the network may be able to intercept traffic. A tool that reproduces the attack is now public, The Hacker News reported on 1 January. Mobile security firm Guardsquare says app logins and account data could be exposed on an unpatched device, and that 95% of 63.7 million devices it observed still lacked the fix nearly ten days later. One security firm lists the flaw as exploited but gives no evidence; Apple's advisory does not say it has been used.",
+   "why": "iPhones, iPads and Macs are in many US homes, and someone running a public Wi-Fi hotspot could use this against those not updated.",
+   "action": "Update iPhones and iPads to 27.3.1, or 18.7.13 on the iPhone XS and XR, and install the latest macOS update on Macs.",
+   "sources": [
+    {
+     "name": "Apple security advisory, iOS 27.3.1",
+     "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+     "name": "Guardsquare researcher, The IT Nerd",
+     "url": "https://itnerd.blog/2026/12/31/guest-post-apples-latest-tls-bug-lets-anyone-on-your-wifi-read-your-apps-traffic/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "point-reyes-listeria-2026",
+   "domain": "disease",
+   "title": "Point Reyes brie, truffle brie and Quinta cheese recalled across the US over listeria",
+   "importance": 2,
+   "place": "Petaluma, California, United States",
+   "lat": 38.23,
+   "lon": -122.64,
+   "status": "confirmed",
+   "numbers": "2 cases, 2 hospitalised, 0 deaths; California and Rhode Island (30 Dec)",
+   "summary": "Point Reyes Farmstead Cheese recalled its soft-ripened cheeses on 30 December after two people were hospitalised with closely related listeria. Both had eaten the brand's cheese, and an open brie from one patient's home carried the same strain. Two brie lots sampled by the FDA also tested positive; sequencing of those is pending. The FDA still calls the link potential. No connection to New York City's listeria rise has been stated.",
+   "why": "The cheese was sold nationwide in grocery stores and by mail, and some packages have best-by dates as late as April 2027.",
+   "action": "Throw out or return Point Reyes Brie, Truffle Brie or Quinta of any date, and clean surfaces it touched.",
+   "sources": [
+    {
+     "name": "FDA outbreak advisory",
+     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-soft-cheese-december-2026"
+    },
+    {
+     "name": "CDC outbreak notice",
+     "url": "https://www.cdc.gov/listeria/outbreaks/cheese-12-26/index.html"
+    },
+    {
+     "name": "FDA recall notice",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "irumu-guma-child-deaths",
+   "domain": "disease",
+   "title": "More than 16 children dead of an undiagnosed illness in Guma village, Ituri, DR Congo",
+   "importance": 3,
+   "place": "Guma, Irumu territory, Ituri, DR Congo",
+   "lat": 1.2,
+   "lon": 30.18,
+   "status": "reported",
+   "numbers": "More than 16 child deaths, 5 to 7 burials a week claimed (31 Dec); number of sick not given; no test result",
+   "summary": "A local civil society leader says more than 16 children have died in Guma village; one report counts from early December, another from November. He describes high fever, swollen bellies and abdominal pain. All figures come from him; no health authority is quoted and no samples are reported taken. Ituri has Ebola, but neither report links it to these deaths. Malaria and typhoid can also cause such symptoms. The map point is approximate.",
+   "why": "The cause is unknown in a province with an Ebola epidemic; no spread beyond the village is reported and nothing points to a risk in the United States now.",
+   "sources": [
+    {
+     "name": "Congo-Press, 31 Dec",
+     "url": "https://www.congo-press.com/sante/ituri-plus-de-16-enfants-decedes-dune-maladie-non-identifiee-dans-le-village-de-guma/"
+    },
+    {
+     "name": "ACP (Congolese state news agency), 1 Jan",
+     "url": "https://acp.cd/science-sante-environnement/irumu-plus-de-16-enfants-meurent-en-deux-mois-dune-maladie-non-identifiee/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2027-01-01T17:30:04-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

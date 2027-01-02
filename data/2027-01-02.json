@@ -1,0 +1,105 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T07:00:03-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "gulf-oil-loading-halt-jan-2027",
+   "domain": "cyber",
+   "title": "Qatar halts oil and gas loading after new strikes on Iran; Iran bars tankers from Gulf terminals",
+   "importance": 3,
+   "place": "Ras Laffan, Qatar",
+   "lat": 25.9,
+   "lon": 51.55,
+   "status": "reported",
+   "numbers": "Brent $90.33 on 31 Dec; US regular gas $3.33, WA $4.07, OR $3.69 a gallon (1 Jan), before the halt",
+   "summary": "The US and Israel launched new strikes on Iran on 2 January. Reuters reports that Qatar suspended oil and gas loading and that Oman told ships to leave its oil hub. Iran's Revolutionary Guards said tankers may not dock at Gulf or Gulf of Oman terminals from 05:30 Pacific on 2 January. Main oil markets reopen Monday; some analysts see crude reaching $100 a barrel. No US fuel shortage has been reported.",
+   "why": "US pump prices tend to follow world crude prices, so a lasting halt would raise fuel costs in the Northwest.",
+   "sources": [
+    {
+     "name": "Reuters via Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/oil-prices-seen-nearing-100-after-us-and-israeli-strikes-on-iran"
+    },
+    {
+     "name": "Reuters via The Business Standard",
+     "url": "https://www.tbsnews.net/worldbiz/middle-east/oil-price-seen-surging-towards-100-after-us-attacks-iran-1649606"
+    },
+    {
+     "name": "Gas Price Today",
+     "url": "https://gas-price-today.com/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "iran-bio-claims-2027",
+   "domain": "disease",
+   "title": "US papers on Iran model an anthrax missile but do not say Iran has anthrax",
+   "importance": 2,
+   "place": "Tehran, Iran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "status": "reported",
+   "numbers": "0 illnesses reported; modelled toll of 23,000 in Tel Aviv from one anthrax missile (1 Jan)",
+   "summary": "The White House released four redacted intelligence pages on 1 January as US and Israeli strikes on Iran resumed. They say Iran keeps refining chemical and biological options and may soon have enough material to arm at least one missile. The anthrax figure is a computer model of an attack on Tel Aviv. In press accounts, the readable text does not say Iran holds anthrax. President Trump also said Iran planned to spray fentanyl over population centres; the pages do not mention that. The claims have not been independently verified.",
+   "why": "Anthrax does not normally pass between people; the concern would be a deliberate release, and press accounts of the pages describe no such plot inside the United States.",
+   "sources": [
+    {
+     "name": "Alhurra (MBN)",
+     "url": "https://alhurra.com/en/66411"
+    },
+    {
+     "name": "SBS News, South Korea",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008920389"
+    },
+    {
+     "name": "JBizNews",
+     "url": "https://jbiznews.com/white-house-declassified-intelligence-iran-plots-tel-aviv/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "highmark-systems-offline",
+   "domain": "cyber",
+   "title": "Health insurer Highmark takes some systems offline over suspicious activity; data theft not confirmed",
+   "importance": 2,
+   "place": "Pittsburgh, Pennsylvania, United States",
+   "lat": 40.44,
+   "lon": -80.0,
+   "status": "confirmed",
+   "numbers": "Nearly 8 million people covered by Highmark and affiliates; no count affected (30 Dec)",
+   "summary": "Highmark, which with its affiliates covers nearly 8 million people, posted a notice on 28 December that some tools used by doctors' offices were offline as a precaution. It separately disclosed an intrusion into cloud software used by its employees. Most provider functions, including authorizations, still worked. The member login page showed a maintenance notice on 29 December; Highmark has not said whether that is related.",
+   "why": "It affects Highmark members, mainly in Pennsylvania, Delaware, West Virginia and New York; no Northwest effect is reported.",
+   "sources": [
+    {
+     "name": "Highmark provider notice",
+     "url": "https://providers.highmark.com/communications-hub/news-and-updates/some-functionality-in-highmarks-provider-portal-currently-unavai.html"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/highmark-provider-chat-analytics-outage/"
+    },
+    {
+     "name": "WGAL",
+     "url": "https://www.wgal.com/article/highmark-inc-says-some-services-offline-suspicious-cyber-activity/74819360"
+    }
+   ],
+   "card": false
+  }
+ ]
+}

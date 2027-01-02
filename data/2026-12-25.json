@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T07:00:02-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "orlando-health-cyber-event",
+   "domain": "cyber",
+   "title": "Orlando Health confirms a cyberattack and names an AI hacking tool; systems still down on day five",
+   "importance": 3,
+   "place": "Orlando, Florida, United States",
+   "lat": 28.54,
+   "lon": -81.38,
+   "status": "confirmed",
+   "numbers": "28 hospitals and 15 freestanding ERs in FL, AL and Puerto Rico (press count); no restoration date (25 Dec)",
+   "summary": "The hospital group said on 24 December that it is defending some systems against Artex, an AI-enabled hacking tool. It had earlier called this only a cyber event. Records access is disrupted, some surgeries were postponed, and online scheduling, bill payment and refill requests were down on Thursday night. Whether Artex caused the outage is not established. Lawsuits cite a gang's claim of 11 GB of stolen data from around November; the group has not confirmed any theft. The FBI warned in November that Artex can help attackers break into a network in under three hours.",
+   "why": "The same freely available tool has been used against other US organisations, so hospitals anywhere in the country could face this.",
+   "update": {
+    "was": "An unexplained cyber event with cancelled appointments and the patient portal down",
+    "now": "A confirmed attack with an AI hacking tool named, and disruption into a fifth day in Florida and Alabama",
+    "why": "The cause has gone from unexplained to a confirmed attack, and the outage has lasted days with no end date"
+   },
+   "sources": [
+    {
+     "name": "FOX 35 Orlando via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/orlando-health-cyberattack-disrupts-care-014445967.html"
+    },
+    {
+     "name": "WSFA / WBRC",
+     "url": "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
+    },
+    {
+     "name": "HeyDay News",
+     "url": "https://heyday.news/articles/orlando-health-confirms-cyberattack-artex-ai-hacking-tool-bbef9027"
+    },
+    {
+     "name": "TechCrunch on the FBI warning",
+     "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "anacron-ubuntu-backdoor",
+   "domain": "cyber",
+   "title": "Hidden backdoor found in a component of Ubuntu 26.10 Linux; older Ubuntu releases are not affected",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-159651; Ubuntu 26.10 only, plus Debian test versions; no known victims (25 Dec)",
+   "summary": "Google found code added to the anacron job scheduler in December 2025 that lets someone already on the computer run a program with full control. Ubuntu lists release 26.10 as vulnerable with a fix in progress; 26.04 and earlier are not affected, nor are Debian's stable releases. Nobody is known to have used it, and who added it is unknown.",
+   "why": "It affects home computers only if they run Ubuntu 26.10 or a system built on it.",
+   "action": "If you run Ubuntu 26.10, install system updates as they arrive.",
+   "sources": [
+    {
+     "name": "Ubuntu security",
+     "url": "https://ubuntu.com/security/CVE-2026-159651"
+    },
+    {
+     "name": "Debian security tracker",
+     "url": "https://security-tracker.debian.org/tracker/CVE-2026-159651"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "orlen-poland-fuel-cyberattack",
+   "domain": "cyber",
+   "title": "Poland: 17 December attack on fuel company Orlen shut stations in Lithuania and Slovakia; most are back",
+   "importance": 2,
+   "place": "Płock, Poland",
+   "lat": 52.55,
+   "lon": 19.7,
+   "status": "confirmed",
+   "numbers": "30 stations shut in Lithuania, about 100 in Slovakia (17 Dec); Orlen not at full capacity (22 Dec)",
+   "summary": "Orlen cut its main refinery off from its IT systems, but fuel production continued. Card payments failed at some Polish stations and gas trading stopped. Depots were restored on 18 December and the Lithuanian stations by 19 December; the chief executive expects full recovery to take at least several weeks. A Polish minister said early findings point to ransomware. Orlen said the attack was likely from the East, but no official attribution has been made.",
+   "why": "No effect on US fuel; it shows an attack on office systems closing fuel stations while the refinery keeps running.",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+    },
+    {
+     "name": "Radio Prague",
+     "url": "https://english.radio.cz/orlen-unipetrol-restores-fuel-distribution-following-cyberattack-8905602"
+    },
+    {
+     "name": "ForeThreat",
+     "url": "https://forethreat.com/news/orlen-cyberattack-disrupts-fuel-payments-gas-trading-dec-2026/"
+    },
+    {
+     "name": "ThreatAft",
+     "url": "https://threataft.com/articles/orlen-tauron-black-thursday-poland-energy-ransomware"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "pointclickcare-outage",
+   "domain": "cyber",
+   "title": "PointClickCare, records software for many US nursing homes, shut down after suspicious activity",
+   "importance": 4,
+   "place": "US and Canada (point: US office, South Jordan, Utah)",
+   "lat": 40.56,
+   "lon": -111.93,
+   "status": "confirmed",
+   "numbers": "Down since 25 Dec 05:00 EST, no return date; company says it serves 27,000 senior care facilities",
+   "summary": "PointClickCare says it detected suspicious activity on its senior care records system and took it offline as a precaution. Its status page lists the records system, medication tracking, pharmacy connections and sign-in as down since 05:00 Eastern on 25 December. It told facilities to switch to downtime procedures and plan for an extended interruption. It has not said how many facilities are affected, or whether anyone got in or took patient data.",
+   "why": "Nursing homes and assisted living across the US use it to track residents' medicines and send pharmacy orders; no list of affected sites by state is published.",
+   "action": "If a relative is in a care facility, ask whether it uses PointClickCare and how it is tracking medicines meanwhile.",
+   "sources": [
+    {
+     "name": "PointClickCare status page",
+     "url": "https://status.pointclickcare.com/"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 5,
+   "id": "kisangani-unexplained-deaths",
+   "domain": "disease",
+   "title": "At least 30 undiagnosed deaths in a month at Kisanga, Kisangani, DR Congo; Ebola suspected locally",
+   "importance": 3,
+   "place": "Kisangani, Tshopo, DR Congo",
+   "lat": 0.51,
+   "lon": 25.19,
+   "status": "reported",
+   "numbers": "30 to 35 deaths in about a month (24 Dec); number of sick not given; no test result",
+   "summary": "The provincial health minister said on 24 December that 30 to 35 people had died in about a month from an illness not yet identified. Four died within 48 hours, three reportedly in one family. Some residents refuse sampling, and reports give no test result or symptoms. Ebola is the leading suspicion: it is already confirmed in the city (121 cases province-wide), and on 21 December a neighbouring mayor called Kisanga an epicentre of it. Officials have not confirmed that link.",
+   "why": "Kisangani is a large river port with an airport, so untraced deaths there raise the chance of an infection travelling onward unseen.",
+   "sources": [
+    {
+     "name": "Radio Okapi, 25 December",
+     "url": "https://www.radiookapi.net/2026/12/25/actualite/sante/tshopo-au-moins-30-deces-signales-en-un-mois-sur-lile-de-kisanga-lies-une"
+    },
+    {
+     "name": "ACP, Congolese press agency, 23 December",
+     "url": "https://acp.cd/science-sante-environnement/kisangani-les-autorites-appelees-a-reagir-apres-le-deces-de-quatre-personnes/"
+    },
+    {
+     "name": "ACP on the mayor of Makiso, 21 December",
+     "url": "https://acp.cd/province/ebola-a-kisangani-le-bourgmestre-de-makiso-denonce-la-resistance-communautaire-a-kisanga/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 6,
+   "id": "puget-sound-windstorm-26-dec",
+   "domain": "cyber",
+   "title": "High wind warning tonight for the Cascade foothills near Seattle; widespread power outages expected",
+   "importance": 3,
+   "place": "North Bend, Washington, United States",
+   "lat": 47.5,
+   "lon": -121.79,
+   "status": "confirmed",
+   "numbers": "Gusts to 65 mph forecast, midnight to 11:00 PST 26 Dec; about 3,500 PSE customers already out (25 Dec, 12:45)",
+   "summary": "The National Weather Service has issued high wind warnings from midnight to 11:00 on Saturday 26 December for the foothills of Snohomish, King and Pierce counties, and expects widespread power outages. Puget Sound Energy says customers should be ready for a multi-day outage in the hardest-hit areas. It names North Bend, Snoqualmie, Maple Valley, Issaquah, Sammamish, Hobart, Mirrormont, Black Diamond, Enumclaw and Buckley. This is a new storm; repairs from last Sunday's are nearly done.",
+   "why": "It could cut power for days in towns east and southeast of Seattle, days after the last storm did the same.",
+   "action": "In those areas, charge phones and battery packs tonight and have light, heat and food that do not need power.",
+   "sources": [
+    {
+     "name": "National Weather Service Seattle",
+     "url": "https://forecast.weather.gov/product.php?site=SEW&issuedby=SEW&product=NPW&format=CI&version=1&glossary=0"
+    },
+    {
+     "name": "KOMO News",
+     "url": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws"
+    },
+    {
+     "name": "KIRO 7",
+     "url": "https://www.kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-25T17:30:04-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

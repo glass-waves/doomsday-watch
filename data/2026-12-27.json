@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T07:00:00-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "oregonsaves-vestwell-breach",
+   "domain": "cyber",
+   "title": "OregonSaves breach exposed records of over 650,000 people, including many who had opted out",
+   "importance": 3,
+   "place": "Salem, Oregon, United States",
+   "lat": 44.94,
+   "lon": -123.04,
+   "status": "confirmed",
+   "numbers": "More than 650,000 people (Oregon Treasury, 11 Dec); 164,944 had funded accounts on 30 Nov",
+   "summary": "An intruder took personal data from Vestwell, the company that runs Oregon's state retirement savings program. Vestwell found the breach on 30 November and the state announced it on 11 December. It covers everyone enrolled since 2017, including former and inactive savers. A Vestwell notice to employers lists names, addresses, birth dates and Social Security numbers; the state has not said which details were exposed for each person. Vestwell says no savings were stolen. Colorado and Illinois programs were also affected.",
+   "why": "Many Oregon workers were enrolled through an employer, so people may be affected without remembering an account.",
+   "action": "Anyone enrolled since 2017 can call 1-844-603-9581 about free credit monitoring, and can freeze their credit.",
+   "sources": [
+    {
+     "name": "Vestwell notice",
+     "url": "https://save.with.vestwell.com/participant-notice"
+    },
+    {
+     "name": "KEZI",
+     "url": "https://www.kezi.com/news/local/cybersecurity-breach-hits-oregon-state-sponsored-retirement-plan/article_bf4fd52a-3f47-4c3b-bc92-a689bd81bd7a.html"
+    },
+    {
+     "name": "When In Your State, via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/oregon-confirms-personal-information-more-010000960.html"
+    },
+    {
+     "name": "Daily Tidings",
+     "url": "https://www.dailytidings.com/oregonians-who-opted-out-of-oregonsaves-still-had-social-security-numbers-exposed-in-breach/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "state-unemployment-systems-attacks",
+   "domain": "cyber",
+   "title": "Kansas declares a disaster over its unemployment system hack; about 30 other states were targeted",
+   "importance": 2,
+   "place": "Topeka, Kansas, United States",
+   "lat": 39.05,
+   "lon": -95.68,
+   "status": "confirmed",
+   "numbers": "About 30 other states targeted; Kansas claimants from 1 Jul 2018 to 9 Dec 2026 may be affected, no count",
+   "summary": "Kansas declared a disaster on 21 December over the attack on its unemployment system, whose public side had not been restored. Investigators believe the intruder may have reached names, birth dates, Social Security numbers and bank details of people who filed since July 2018. The theft is not confirmed.",
+   "why": "The same wave of attacks has reached state benefit systems across the country, and stolen claimant data can be used for fraud.",
+   "update": {
+    "was": "at least 17 states hit, with small counts of people's data accessed",
+    "now": "about 30 other states targeted, and over eight years of Kansas claimants possibly exposed",
+    "why": "one state has declared a disaster and the data at risk now includes bank details and Social Security numbers"
+   },
+   "sources": [
+    {
+     "name": "Scripps News, via KPAX",
+     "url": "https://www.kpax.com/science-and-tech/artificial-intelligence/kansas-governor-issues-disaster-declaration-after-ai-driven-cyberattack"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 3,
+   "id": "principal-financial-cyberattack",
+   "domain": "cyber",
+   "title": "Principal Financial still checking whether 401(k) customers' data was taken in December cyberattack",
+   "importance": 2,
+   "place": "Des Moines, Iowa, United States",
+   "lat": 41.59,
+   "lon": -93.62,
+   "status": "confirmed",
+   "numbers": "Serves over 11 million participants in about 42,000 plans; no count of people affected (26 Dec)",
+   "summary": "The retirement plan company detected suspicious activity on 2 December and shut systems down the next day, cutting off account access for nearly two weeks. Access is back. Its investigation into whether personal information was affected is still open, as of 26 December.",
+   "why": "Many US workplace retirement plans are run by Principal.",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://www.cybersecuritydive.com/news/principal-financial-ceos-401k-service-restoration/877331/"
+    }
+   ],
+   "card": false
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-27T17:30:05-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

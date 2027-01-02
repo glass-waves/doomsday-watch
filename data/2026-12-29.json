@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:00:00-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "wyoming-state-cyberattacks-emergency",
+   "domain": "cyber",
+   "title": "Wyoming declares an emergency after four cyber incidents in December; personal data was stolen",
+   "importance": 3,
+   "place": "Cheyenne, Wyoming, United States",
+   "lat": 41.14,
+   "lon": -104.82,
+   "status": "confirmed",
+   "numbers": "4 incidents, 8 to 25 Dec; a handful of agencies affected; no count of people whose data was taken (28 Dec)",
+   "summary": "Governor Mark Gordon declared the emergency on 28 December and activated five National Guard members. Officials confirmed that personal information of residents and state employees was stolen, mostly in an attack on Christmas Day, but gave no count. Several state websites are offline, including the Secretary of State's; payroll and unemployment insurance are running. The state's technology chief said the attackers appeared to use AI. Nobody has been named as responsible. Maryland, Missouri and Kansas declared similar emergencies earlier in December.",
+   "why": "State governments across the country are being attacked this month, and they hold identity records on most residents; no Northwest state is named in this case.",
+   "sources": [
+    {
+     "name": "Wyoming Public Media",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    },
+    {
+     "name": "Cowboy State Daily",
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/wyoming-declares-state-of-emergency-after-cyberattacks/"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "go-outdoors-licence-vendor-breach",
+   "domain": "cyber",
+   "title": "Idaho confirms its hunting and fishing licence site was part of the multi-state vendor breach",
+   "importance": 3,
+   "place": "Boise, Idaho, United States",
+   "lat": 43.62,
+   "lon": -116.2,
+   "status": "confirmed",
+   "numbers": "4 states confirmed: Idaho, Florida, South Carolina, Tennessee; no count of people or data types from Idaho (29 Dec)",
+   "summary": "Idaho Fish and Game said on Tuesday afternoon that someone gained unauthorized access to data on GoOutdoorsIdaho.com, the vendor site that sells its hunting and fishing licences. The agency says the breach appears to affect several states and that there is no sign of further access. It has not said what data was involved, how many people are affected or when it happened. Affected people are to be notified.",
+   "why": "Anyone who bought an Idaho licence through the site may have had personal details exposed.",
+   "update": {
+    "was": "Three states confirmed (Florida, South Carolina, Tennessee), with Idaho only using a similar site",
+    "now": "Idaho confirms unauthorized access to data on its own licence site",
+    "why": "A Northwest state is now confirmed as affected"
+   },
+   "sources": [
+    {
+     "name": "Idaho Fish and Game",
+     "url": "https://idfg.idaho.gov/article/notice-security-incident-third-party-hosted-website"
+    }
+   ],
+   "card": true,
+   "edition": "pm",
+   "changed": true
+  },
+  {
+   "n": 3,
+   "id": "citrix-endpoint-management-breach",
+   "domain": "cyber",
+   "title": "Citrix says an intruder copied customer data from its service for managing work phones and laptops",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "Theft on 24 Dec; number of customers not disclosed (28 Dec); CVE-2026-90436",
+   "summary": "Citrix disclosed on 28 December that an attacker broke into its Endpoint Management cloud on 24 December and took data on some customers, including passwords, access keys and device details such as location history. It is telling all customers to replace their credentials. The same flaw is being used against the version that organizations run themselves, for which a fix is available.",
+   "why": "Employers use it to control staff phones and laptops, so stolen keys could open the way into other organizations; none has been named.",
+   "sources": [
+    {
+     "name": "The Hacker News, citing the Citrix notice",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "oscar-health-breach",
+   "domain": "cyber",
+   "title": "Health insurer Oscar says member data was taken; a Texas filing lists 8.1 million people",
+   "importance": 3,
+   "place": "New York, New York, United States",
+   "lat": 40.71,
+   "lon": -74.01,
+   "status": "confirmed",
+   "numbers": "8,103,237 people, 1,584,789 of them in Texas (Texas attorney general filing, 28 Dec)",
+   "summary": "Oscar Health describes three incidents: member data copied through an employee account on 22 and 23 November, fake provider accounts found on 24 November, and stolen provider, broker and member logins found about 12 December. Data varies by person and can include Social Security numbers, diagnoses, medications and claims. The total comes from press reports of the Texas filing; Oscar's own notice gives no number. No Northwest count was found.",
+   "why": "Social Security numbers and medical details from a national insurer can be used for identity and insurance fraud.",
+   "action": "If you have been an Oscar member, look for its letter, mailed from 23 December, which explains how to enroll in free identity monitoring.",
+   "sources": [
+    {
+     "name": "Oscar Health notice",
+     "url": "https://www.hioscar.com/datasecuritynotice"
+    },
+    {
+     "name": "BreachNews, on the Texas filing",
+     "url": "https://breachnews.com/breaches/oscar-health-data-breach-8-1-million-members/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 5,
+   "id": "caselle-utility-billing-incident",
+   "domain": "cyber",
+   "title": "Break-in at a city software firm stops online utility bill payment in towns in several states",
+   "importance": 2,
+   "place": "Woodstock, Illinois, United States",
+   "lat": 42.31,
+   "lon": -88.45,
+   "status": "confirmed",
+   "numbers": "Disruption reported by cities in IL, IA, CO and TN (29 Dec); Caselle says it serves 1,450+ local governments and utility districts",
+   "summary": "Caselle, whose software runs billing and accounting for small cities, took online services down on 25 December after unauthorized activity. Woodstock, Illinois says customer names, addresses, account numbers and billing history may have been accessed; Caselle reports no evidence that full card or bank numbers were. No report of a cut to water or power service was found.",
+   "why": "Caselle's website lists cities in Oregon and Idaho as customers, though none has been reported affected.",
+   "sources": [
+    {
+     "name": "Northwest Herald (Shaw Local)",
+     "url": "https://www.shawlocal.com/northwest-herald/2026/12/29/woodstock-utility-customer-data-exposed-in-caselle-cybersecurity-incident/"
+    },
+    {
+     "name": "WSMV Nashville",
+     "url": "https://www.wsmv.com/2026/12/29/cybersecurity-incident-hits-middle-tennessee-governments-utility-billing-provider/"
+    },
+    {
+     "name": "Lake and McHenry County Scanner",
+     "url": "https://www.lakemchenryscanner.com/2026/12/29/woodstock-utility-customers-information-accessed-in-cyberattack-on-citys-software-provider-online-payments-down/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 6,
+   "id": "eztaxreturn-breach",
+   "domain": "cyber",
+   "title": "Tax filing site ezTaxReturn.com reports a breach affecting 2.6 million people",
+   "importance": 2,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "2,600,000 people (Oregon DOJ listing, 29 Dec); breach dated 10 Dec 2026; data types not stated",
+   "summary": "The Oregon Department of Justice listed the breach on 29 December, with the break-in and its discovery both dated 10 December. The listing does not say what data was taken, or whether the count is national or for Oregon alone. No company statement or press report was found.",
+   "why": "Online tax filing accounts normally hold Social Security numbers and income details, and tax season opens within weeks.",
+   "sources": [
+    {
+     "name": "Oregon Department of Justice breach list",
+     "url": "https://justice.oregon.gov/consumer/databreach/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "google-gemini-code-theft",
+   "domain": "cyber",
+   "title": "Google says an intruder stole copies of two Gemini AI models; no customer data was accessed",
+   "importance": 2,
+   "place": "Mountain View, California, United States",
+   "lat": 37.39,
+   "lon": -122.08,
+   "status": "confirmed",
+   "numbers": "2 models copied, Gemini 4 Hydrogen and Gemini 4 Carbon, on 24 and 25 Dec; attacker not named (29 Dec)",
+   "summary": "Google told US regulators that an attacker used a flaw involving an employee credential to enter a test environment on 24 and 25 December and copy two Gemini 4 models. It says it found no access to customer or user data, no tampering, and that its products are running normally. It has not named the attacker or said whether the models' core weights were taken.",
+   "why": "No direct effect on households has been reported; stolen AI models could later help other attackers.",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-29T17:30:00-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}

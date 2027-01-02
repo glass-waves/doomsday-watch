@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T07:00:00-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 1,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "urumqi-mers",
+   "domain": "disease",
+   "title": "Urumqi MERS: a patient's relative with no symptoms tests positive for antibodies",
+   "importance": 4,
+   "place": "Urumqi, Xinjiang, China",
+   "lat": 43.83,
+   "lon": 87.62,
+   "status": "confirmed",
+   "numbers": "3 cases, 1 death; 1 of 12 close contacts of the first case antibody-positive (WHO, 31 Dec)",
+   "summary": "WHO reported on 31 December that an adult in the first patient's household has neutralising antibodies to MERS. The relative had no symptoms, animal contact or travel outside the area. WHO says it is not yet known whether this is a further infection or person-to-person spread; a second blood sample is needed. The case count is unchanged, and the source of all three infections is unknown. Of 367 contacts, 331 had finished 14 days of observation by 22 December with no confirmed secondary case. Tests of 120 severe pneumonia patients elsewhere in the city were negative.",
+   "why": "If confirmed, it would point to mild infections passing unnoticed in a city with an international airport, though MERS has rarely spread far outside hospitals.",
+   "update": {
+    "was": "3 cases, 1 death, with no sign of infection in any contact",
+    "now": "The same 3 cases, plus one household contact with MERS antibodies and no symptoms",
+    "why": "It is the first sign of possible person-to-person spread, not yet confirmed"
+   },
+   "sources": [
+    {
+     "name": "WHO Disease Outbreak News, 31 Dec 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+    },
+    {
+     "name": "Avian Flu Diary",
+     "url": "https://afludiary.blogspot.com/2026/12/who-updated-middle-east-respiratory.html"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 2,
+   "id": "avant-lender-breach",
+   "domain": "cyber",
+   "title": "Online lender Avant: breach affects nearly 11 million people, 596,917 of them in Washington state",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "10,986,148 people in all (Oregon DOJ listing); 596,917 in Washington (attorney general, 7 Dec)",
+   "summary": "Avant, a US online lender, says an intruder used a vendor's login to reach its data from as early as 8 April 2026 until it was noticed on 27 October. Depending on the person, the data can include Social Security number, date of birth, government ID, bank account and routing numbers and, for a small group, Avant card details. Avant has not said how many people had each type exposed. The filings date from 7 December; this page had not covered them before.",
+   "why": "About 597,000 Washington residents are affected, and the data is the kind used to open loans or draw on bank accounts in someone else's name.",
+   "action": "If you ever dealt with Avant, look for its letter, which carries 24 months of free credit monitoring, and consider a credit freeze.",
+   "sources": [
+    {
+     "name": "Washington attorney general breach list",
+     "url": "https://www.atg.wa.gov/data-breach-notifications"
+    },
+    {
+     "name": "Oregon Department of Justice breach list",
+     "url": "https://justice.oregon.gov/consumer/databreach/"
+    },
+    {
+     "name": "Avant notice (copy at ClassAction.org)",
+     "url": "https://www.classaction.org/media/avant-data-breach-web-notice-2026.pdf"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 3,
+   "id": "european-banks-online-shutoffs",
+   "domain": "cyber",
+   "title": "At least 18 banks in six European countries have cut back online services after attacks or as a precaution",
+   "importance": 2,
+   "place": "Bologna, Emilia-Romagna, Italy",
+   "lat": 44.49,
+   "lon": 11.34,
+   "status": "reported",
+   "numbers": "At least 18 banks in 6 countries in two weeks (The Record, 31 Dec); no US bank named",
+   "summary": "The Record counts at least 18 banks that restricted online services in the past two weeks, some after break-ins and others as a precaution. The largest case is CSE near Bologna, which runs systems for 223 Italian banks and confirmed an attack at Christmas; it says no money or customer data was stolen. Some services are due to stay off until 4 January. The article names no US bank.",
+   "why": "No direct effect on US accounts is reported; it shows that an attack on one shared supplier can take many banks offline at once.",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 4,
+   "id": "new-life-recovery-vancouver-breach",
+   "domain": "cyber",
+   "title": "Vancouver, Washington: addiction treatment nonprofit says an ex-employee sent out patient records",
+   "importance": 2,
+   "place": "Vancouver, Washington, United States",
+   "lat": 45.64,
+   "lon": -122.66,
+   "status": "confirmed",
+   "numbers": "611 people, a preliminary estimate (30 Dec)",
+   "summary": "New Life Recovery Services says records were emailed to outside accounts between 7 May and 30 October 2026, when it found out. They include names, dates of birth, addresses, Medicaid ID numbers and substance use treatment records. It suspects the aim was to set up a competing business.",
+   "why": "It affects patients of one clinic group in southwest Washington; the records are sensitive but the number is small.",
+   "sources": [
+    {
+     "name": "KOIN via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/vancouver-behavioral-health-group-says-223710619.html"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 5,
+   "id": "d0wnp0ur-ios-27-exploit-kit",
+   "domain": "cyber",
+   "title": "Attack code for iPhones on iOS 27.0 to 27.2.1 is running on live websites; iOS 27.3.1 fixes it",
+   "importance": 4,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "A small number of sites, none named as US; no confirmed thefts; iOS 27.0 to 27.2.1 targeted (31 Dec)",
+   "summary": "Two security firms, iVerify and Report URI, published details on 31 December of a kit called d0wnp0ur that attacks iPhones when they open a compromised web page in Safari. It was first captured on 28 December, on Turkish-language streaming sites and an Arabic-language adult site. The kit is unfinished and iVerify has not seen it take data from any real phone, but it is built to take login sessions, saved passwords and files. Apple fixed the main flaw in iOS 27.3. Version 27.3.1 also fixes a separate flaw that lets whoever controls a Wi-Fi network read app traffic; no attacks with that one are reported.",
+   "why": "iVerify estimates about one in three iPhones ran the targeted versions in November, and the attack code is now public for others to reuse.",
+   "action": "Update iPhones and iPads on version 27 to 27.3.1 or later; iPads staying on version 26 need 26.7.4 or later.",
+   "sources": [
+    {
+     "name": "iVerify",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+     "name": "Report URI",
+     "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild/"
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "name": "Apple, iOS 27.3.1 security notes",
+     "url": "https://support.apple.com/en-us/150281"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 6,
+   "id": "virginia-cyber-emergency-ebt",
+   "domain": "cyber",
+   "title": "Virginia declares a cyber emergency; food benefit card data was accessed in a Christmas attack",
+   "importance": 3,
+   "place": "Richmond, Virginia, United States",
+   "lat": 37.54,
+   "lon": -77.44,
+   "status": "confirmed",
+   "numbers": "No count of people; attacks on 24 and 25 Dec; at least the 5th state emergency over cyberattacks this month (31 Dec)",
+   "summary": "Virginia's governor declared a state of emergency on 31 December over attacks on state agencies and activated National Guard members. The social services department says attackers accessed food benefit (SNAP) card information and personal information of some Virginians; it is still checking which records. January cash assistance will be paid one day late, and some online services remain down. The attackers have not been named. DysruptionHub counts Maryland, Missouri, Kansas and Wyoming as the earlier emergency declarations.",
+   "why": "Attacks on state benefit systems are spreading from state to state; no Washington, Oregon or Idaho agency is named in this one.",
+   "sources": [
+    {
+     "name": "Virginia Department of Social Services",
+     "url": "https://www.dss.virginia.gov/security/"
+    },
+    {
+     "name": "Governor of Virginia",
+     "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/virginia-cyber-state-of-emergency-social-services/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "vail-resorts-breach",
+   "domain": "cyber",
+   "title": "Ski company Vail Resorts, owner of Stevens Pass: leaked files hold 8.9 million email addresses",
+   "importance": 2,
+   "place": "Broomfield, Colorado, United States",
+   "lat": 39.92,
+   "lon": -105.09,
+   "status": "confirmed",
+   "numbers": "8.9 million email addresses (Have I Been Pwned, 30 Dec); no count from the company",
+   "summary": "The breach lookup service Have I Been Pwned added the leaked Vail Resorts files on 30 December. They mix guests and employees and include names, addresses, phone numbers, birth dates, pass purchases and partial card data for some; no passwords are listed. The service says the company confirmed a breach. Vail has reportedly not said publicly whether guest records were taken.",
+   "why": "Vail runs Stevens Pass in Washington, and the details could make scam messages to its guests more convincing.",
+   "sources": [
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com/Breach/Vail"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-31T17:30:00-08:00",
+  "ran": [
+   "cyber"
+  ]
+ }
+}

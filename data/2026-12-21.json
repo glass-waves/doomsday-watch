@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:00:05-08:00",
+ "watches": [
+  {
+   "domain": "disease",
+   "ok": 2,
+   "expected": 2
+  },
+  {
+   "domain": "cyber",
+   "ok": 2,
+   "expected": 2
+  }
+ ],
+ "findings": [
+  {
+   "n": 1,
+   "id": "orlando-health-cyber-event",
+   "domain": "cyber",
+   "title": "Orlando Health cyber event now cancelling appointments; patient portal down, staff on paper",
+   "importance": 3,
+   "place": "Orlando, Florida, United States",
+   "lat": 28.54,
+   "lon": -81.38,
+   "status": "reported",
+   "numbers": "Patient portal, some systems and phones down; about two dozen facilities in the network (21 Dec 16:49 EST)",
+   "summary": "Orlando Health confirms a cyber event affecting several electronic systems and phone lines. Local station WESH reports that it is slowing and cancelling patient appointments and that the MyChart portal is unavailable; employees told it that email is down and work is on paper. The company would not say whether it is ransomware. It also owns six Baptist Health hospitals in Alabama, but has not said which sites are affected or whether emergency rooms are taking ambulances.",
+   "why": "It is far from the Northwest, but shows how an attack on a hospital group cuts off appointments and records for a whole region.",
+   "update": {
+    "was": "Several systems and phones down, effect on patients not stated",
+    "now": "Appointments reported cancelled, patient portal down, staff on paper",
+    "why": "The disruption has moved from IT systems to patient care"
+   },
+   "sources": [
+    {
+     "name": "WESH 2 Orlando",
+     "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
+    },
+    {
+     "name": "ABC 33/40 Alabama",
+     "url": "https://abc3340.com/news/local/orlando-health-reports-cyber-incident-impact-on-alabama-hospitals-unclear"
+    }
+   ],
+   "card": true,
+   "edition": "pm",
+   "changed": true
+  },
+  {
+   "n": 2,
+   "id": "premise-health-insider-breach",
+   "domain": "cyber",
+   "title": "Premise Health: ex-employee copied data on 2.76 million patients, including 49,444 in Washington",
+   "importance": 3,
+   "place": "Brentwood, Tennessee, United States",
+   "lat": 36.03,
+   "lon": -86.78,
+   "status": "confirmed",
+   "numbers": "2,760,000 people nationally, 49,444 in Washington (HIPAA Journal, 21 Dec)",
+   "summary": "Premise Health, which runs workplace clinics for employers, says a former employee copied company data starting on 26 March 2026; it found out on 18 September. The federal breach portal now lists 2.76 million people, up from about 68,000 first reported, according to HIPAA Journal. The data varies by person and can include Social Security numbers, birth dates, insurance and treatment details. The company says it has found no misuse.",
+   "why": "Washington residents who used an employer-sponsored clinic may be among those affected.",
+   "action": "If anyone in the household has used a Premise Health workplace clinic, watch for a letter and consider a free credit freeze.",
+   "sources": [
+    {
+     "name": "HIPAA Journal",
+     "url": "https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/"
+    },
+    {
+     "name": "GovInfoSecurity",
+     "url": "https://www.govinfosecurity.com/premise-health-insider-breach-could-affect-millions-a-33377"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 3,
+   "id": "guitar-center-card-breach",
+   "domain": "cyber",
+   "title": "Guitar Center breach exposed payment card data of nearly 4.4 million people",
+   "importance": 3,
+   "place": "Westlake Village, California, United States",
+   "lat": 34.15,
+   "lon": -118.81,
+   "status": "confirmed",
+   "numbers": "4,372,397 people (Oregon DOJ filing, 16 Dec)",
+   "summary": "Music retailer Guitar Center told Oregon regulators that 4,372,397 people were affected by a breach it discovered on 27 November and reported on 16 December. State filings say payment card information was exposed; coverage of the Massachusetts filing says it does not indicate Social Security numbers were involved. How the intruders got in, and whether online or in-store purchases were affected, has not been made public.",
+   "why": "It is a national retailer, so card details from Northwest shoppers may be among those exposed.",
+   "action": "If you have paid by card at Guitar Center, check recent statements and ask the card issuer for a replacement card.",
+   "sources": [
+    {
+     "name": "Oregon Department of Justice breach database",
+     "url": "https://justice.oregon.gov/consumer/databreach/"
+    },
+    {
+     "name": "CloudLinkTech",
+     "url": "https://www.cloudlinktech.com/news/guitar-center-data-breach-may-affect-4-4-million/"
+    },
+    {
+     "name": "ClaimDepot",
+     "url": "https://www.claimdepot.com/data-breach/guitar-center-2026-12"
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": 4,
+   "id": "wellsky-home-care-outage",
+   "domain": "cyber",
+   "title": "Home health and hospice software WellSky back online after a three-day security shutdown",
+   "importance": 2,
+   "place": "Overland Park, Kansas, United States",
+   "lat": 38.98,
+   "lon": -94.67,
+   "status": "confirmed",
+   "numbers": "Home Health and Hospice down 17 Dec to 20 Dec 19:00 CST; Personal Care returning 21 Dec",
+   "summary": "WellSky took its Home Health, Hospice and Personal Care software offline on 17 December after detecting suspicious activity. Home Health and Hospice returned on the evening of 20 December and Personal Care was being brought back on 21 December with some functions limited. WellSky has not said whether data was taken.",
+   "why": "Agencies that send nurses and aides to homes across the US use it, so some visits may still be rescheduled.",
+   "sources": [
+    {
+     "name": "WellSky status page",
+     "url": "https://status.home.wellsky.com/"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 5,
+   "id": "woolworths-australia-cyberattack",
+   "domain": "cyber",
+   "title": "Australia: cyberattack on largest grocer Woolworths left shelves thin; online shopping still down",
+   "importance": 2,
+   "place": "Sydney, New South Wales, Australia",
+   "lat": -33.87,
+   "lon": 151.21,
+   "status": "confirmed",
+   "numbers": "Online shopping down since 8 Dec; 14M customer records exposed in an earlier incident; stock gaps in 4 states (15 Dec)",
+   "summary": "Woolworths, Australia's largest supermarket chain, shut its website, app and delivery services on 8 Dec after a second intrusion, days after disclosing a breach of 14 million customer records. Distribution centres in Victoria and New South Wales processed orders by hand and stores ran short of some stock. It is working with the Australian Signals Directorate; online services were still not restored more than a week later.",
+   "why": "Shows how an attack on a grocer's IT can reach store shelves through distribution; the same can happen to a US chain.",
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
+    },
+    {
+     "name": "AP via KUOW",
+     "url": "https://www.kuow.org/npr-news/2026-12-15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/woolworths-offline-more-than-a-week-why-is-recovery-taking-so-long/v81rytlt4"
+    }
+   ],
+   "card": false
+  },
+  {
+   "n": 6,
+   "id": "puget-sound-snow-power-outage",
+   "domain": "cyber",
+   "title": "Snowstorm leaves about 316,000 Puget Sound customers without power; repairs to take days",
+   "importance": 4,
+   "place": "Seattle, Washington, United States",
+   "lat": 47.61,
+   "lon": -122.33,
+   "status": "confirmed",
+   "numbers": "About 316,000 customers out across the region, 251,397 of them PSE (21 Dec 12:30 PST); peak near 500,000 on 20 Dec",
+   "summary": "Heavy wet snow on 20 December brought down trees and lines around Puget Sound. Puget Sound Energy said at noon on 21 December that restoring power will be a multi-day effort and that many customers would not get it back that day. Seattle City Light had about 20,000 customers out, Snohomish PUD about 19,800 and Tacoma about 4,500. Sea-Tac reopened all runways on Monday after closures on Sunday, with more flights cancelled. The coverage read mentions no hospital, water or 911 failures. The cause is weather, not an attack.",
+   "why": "This is a multi-day power cut in the Pacific Northwest, with very cold temperatures forecast overnight.",
+   "action": "If your power is out, plan for several days without it; PSE's storm page links to county lists of warming shelters.",
+   "sources": [
+    {
+     "name": "Puget Sound Energy storm alert",
+     "url": "https://www.pse.com/en/outage/outage-map"
+    },
+    {
+     "name": "KOMO News",
+     "url": "https://komonews.com/news/local/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore"
+    },
+    {
+     "name": "OPB / AP",
+     "url": "https://www.opb.org/article/2026/12/21/heavy-pacific-northwest-snow-snarls-christmas-travel-knocks-out-power-for-hundreds-of-thousands/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 7,
+   "id": "apple-ios-cve-2026-145459",
+   "domain": "cyber",
+   "title": "Apple releases iOS 27.3.1 to fix an iPhone flaw that may have been used in targeted attacks",
+   "importance": 3,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "status": "confirmed",
+   "numbers": "CVE-2026-145459, fixed in iOS and iPadOS 27.3.1 (21 Dec); use reported against specific individuals only",
+   "summary": "Apple released iOS and iPadOS 27.3.1 on 21 December for iPhone 11 and later and recent iPads. It fixes a flaw in the backup system that could let a malicious file run code. Apple says it is aware of a report that the flaw may have been used in an extremely sophisticated attack on specific individuals, on versions before iOS 27.3. OpenAI and Citizen Lab researchers reported it. The update also fixes a certificate flaw that could let someone on the network intercept traffic; Apple does not say that one was exploited.",
+   "why": "iPhones and iPads are in many US homes; known use is narrow, but published fixes can help others copy an attack.",
+   "action": "Install iOS or iPadOS 27.3.1 under Settings, General, Software Update.",
+   "sources": [
+    {
+     "name": "Apple security notes, iOS 27.3.1",
+     "url": "https://support.apple.com/en-us/150281"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 8,
+   "id": "santiam-hospital-breach",
+   "domain": "cyber",
+   "title": "Santiam Hospital in Stayton, Oregon: breach exposed records of 104,707 people, including SSNs",
+   "importance": 3,
+   "place": "Stayton, Oregon, United States",
+   "lat": 44.8,
+   "lon": -122.79,
+   "status": "confirmed",
+   "numbers": "104,707 people (Oregon DOJ filing, 18 Dec)",
+   "summary": "Santiam Hospital & Clinics says files with patient information were taken on 9 October 2026. They may include names, Social Security numbers, insurance details, diagnoses, treatment and prescriptions. The count comes from the hospital's filing with the Oregon Department of Justice, reported 18 December. The hospital's notice says letters began going out on 18 November. A ransomware group called Anubis has claimed the attack; that is the group's own claim.",
+   "why": "A Northwest hospital lost the kind of data used for identity and medical fraud.",
+   "action": "If you have been a patient there, freeze your credit and check insurer statements; the hospital's helpline is 844-971-8704.",
+   "sources": [
+    {
+     "name": "Santiam Hospital notice",
+     "url": "https://santiamhospital.org/data-incident/"
+    },
+    {
+     "name": "Oregon DOJ breach list",
+     "url": "https://justice.oregon.gov/consumer/databreach/"
+    }
+   ],
+   "card": true,
+   "edition": "pm"
+  },
+  {
+   "n": 9,
+   "id": "caixa-geral-portugal-cyberattack",
+   "domain": "cyber",
+   "title": "Portugal's largest bank shuts its website and app after a cyberattack; cards and ATMs still work",
+   "importance": 2,
+   "place": "Lisbon, Portugal",
+   "lat": 38.72,
+   "lon": -9.14,
+   "status": "confirmed",
+   "numbers": "About 2.6 million online customers cut off; cards and ATMs working (21 Dec)",
+   "summary": "Caixa Geral de Depósitos said on 21 December that it had suspended its website and app as a precaution after an attack. It has found no sign that customer data or accounts were compromised. Portugal's cybersecurity centre expects access to return over about two days. The central bank governor advised households to keep some cash and more than one way to pay.",
+   "why": "No US effect is reported; it shows online banking can go dark for days while cards keep working.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203"
+    },
+    {
+     "name": "Jornal Económico (Portuguese)",
+     "url": "https://jornaleconomico.sapo.pt/noticias/caixa-alvo-de-ciberataque-servicos-devem-regressar-dentro-de-dois-dias"
+    }
+   ],
+   "card": false,
+   "edition": "pm"
+  }
+ ],
+ "afternoon": {
+  "at": "2026-12-21T17:30:05-08:00",
+  "ran": [
+   "disease",
+   "cyber"
+  ]
+ }
+}
